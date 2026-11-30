@@ -117,6 +117,7 @@ def search_batch(aliases, since, token, seen, first_run):
 # 기사 가치가 낮은 반복성 사건: 보고서 맨 아래로 묶고 텔레그램에선 건수만 알린다
 ROUTINE_PATTERNS = {
     "Partnerships and Unincorporated Associations": "위조품 판매상 일괄 상표소송(Schedule A)",
+    "DMCA Subpoena": "저작권 침해자 정보 소환장(DMCA)",
 }
 
 
@@ -387,6 +388,37 @@ def notify(new_cases, report_md):
             s.send_message(msg)
 
 
+def build_digest(new_cases, updates, now, aborted=None):
+    """예약 실행용 압축 요약. Claude는 이 파일만 읽고 [검색] 항목만 보도 대조하면 된다."""
+    from collections import Counter
+    check = [c for c in new_cases if not c.get("routine")]
+    major = [u for u in updates if u["level"] == "주요"]
+    routine = [c for c in new_cases if c.get("routine")]
+    minor = [u for u in updates if u["level"] != "주요"]
+    mail = bool(check or major or aborted)
+    L = [f"MAIL: {'YES' if mail else 'NO'}",
+         f"RUN: {now:%Y-%m-%d %H:%M} UTC / 신규 {len(new_cases)} (검색대상 {len(check)}, 반복성 {len(routine)}) / 진행 {len(updates)} (주요 {len(major)})"]
+    if aborted:
+        L.append(f"ERROR: {aborted}")
+    if check:
+        L.append("\n[검색] 신규 사건")
+        for i, c in enumerate(check, 1):
+            L.append(f"N{i}. {c['company']} | {c['caseName'][:120]} | {c['dateFiled']} | {c['court']} | {c['nos'] or '유형 미기재'} | {c['url']}")
+    if major:
+        L.append("\n[검색] 추적 사건 주요 진행")
+        for i, u in enumerate(major, 1):
+            L.append(f"P{i}. {u['company']} | {u['caseName'][:90]} | {u['entry_date']} | {u['short'][:80]} | {u['description'][:240]} | PDF {'있음' if u['pdf'] else '없음'} | {u['url']}")
+    # 메일 ⑤⑥ 절은 그대로 붙여 쓰도록 완성형으로 만든다
+    L.append("\n[메일⑤ 반복성 사건]")
+    L += [f"- {c['company']} | {c['caseName'][:100]} | {c['dateFiled']} | {c['court']} | {c['routine']}" for c in routine] or ["없음"]
+    L.append("\n[메일⑥ 일상 절차 기록]")
+    cnt = Counter((u["company"], u["caseName"][:70]) for u in minor)
+    L += [f"- {comp} {name}: {n}건" for (comp, name), n in cnt.most_common()] or ["없음"]
+    text = "\n".join(L)
+    (REPORT_DIR / "digest.txt").write_text(text, encoding="utf-8")
+    return text
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--since", help="YYYY-MM-DD 이후 접수 사건 조회 (기본: 마지막 실행 - 3일)")
@@ -397,7 +429,12 @@ def main():
     ap.add_argument("--follow-add", metavar="DOCKET_ID", help="사건을 고정 추적 목록에 추가 (만료 없음)")
     ap.add_argument("--follow-remove", metavar="DOCKET_ID", help="사건을 추적 목록에서 제거")
     ap.add_argument("--follow-list", action="store_true", help="추적 목록 출력")
+    ap.add_argument("--digest", action="store_true", help="예약 실행용 압축 요약만 출력")
     args = ap.parse_args()
+    real_out = sys.stdout
+    if args.digest:
+        import io
+        sys.stdout = io.StringIO()
 
     if args.follow_add or args.follow_remove or args.follow_list:
         STATE_DIR.mkdir(exist_ok=True)
@@ -541,6 +578,9 @@ def main():
     SEEN_FILE.write_text(json.dumps(seen, ensure_ascii=False, indent=0), encoding="utf-8")
     if not aborted:
         LAST_RUN_FILE.write_text(now.isoformat())
+    if args.digest:
+        sys.stdout = real_out
+        print(build_digest(new_cases, updates, now, aborted))
 
 
 if __name__ == "__main__":
