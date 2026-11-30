@@ -1,17 +1,16 @@
-MAIL: YES
-RUN: 2026-11-30 21:49 UTC / 신규 1 (검색대상 0, 반복성 1) / 진행 10 (주요 1)
-
-[검색] 추적 사건 주요 진행
-P1. 르네사스 | Navitas Semiconductor Ireland, LLC v. Renesas Electronics Coporation | 2026-11-30 | Consolidate Cases | Consolidate Cases | PDF 없음 | https://www.courtlistener.com/docket/75108796/7/navitas-semiconductor-ireland-llc-v-renesas-electronics-coporation/
+MAIL: NO
+RUN: 2026-11-30 23:35 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 15 (주요 0)
 
 [메일⑤ 반복성 사건]
-- 네이버·카카오 | WEBTOON Entertainment Inc. v. In Re DMCA Subpoena to Namecheap, Inc. | 2026-11-30 | District Court, N.D. California | 저작권 침해자 정보 소환장(DMCA)
+없음
 
 [메일⑥ 일상 절차 기록]
+- 현대차그룹 Hunter-Brock v. Hyundai Motor America, Inc.: 6건
 - 엔비디아 INFERENCE STACK INC. v. NVIDIA Corporation: 2건
-- LG에너지솔루션 LG ENERGY SOLUTION, LTD v. SIGMA MINERAO S.A: 2건
+- 엔비디아 Kistenmacher v. NVIDIA Corporation: 1건
 - 삼성전자 Kravchuck v. Samsung Electronics America, Inc.: 1건
+- LG전자 Johnson Controls Building Solutions, LLC v. LG Electronics, Inc.: 1건
+- 현대차그룹 Vierra v. Hyundai Motor America: 1건
 - LG전자 Solomon v. LG Electronics USA, Inc.: 1건
-- 삼성전자 Smart Skins LLC v. Samsung Electronics America, Inc.: 1건
-- 르네사스 Navitas Semiconductor Ireland, LLC v. Renesas Electronics Coporation: 1건
-- 삼성전자 Roberts v. Samsung Electronics America Inc: 1건
+- LG에너지솔루션 LG ENERGY SOLUTION, LTD v. SIGMA MINERAO S.A: 1건
+- 네이버·카카오 WEBTOON Entertainment Inc. v. In Re DMCA Subpoena to Namecheap, Inc.: 1건
