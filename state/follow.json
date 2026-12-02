@@ -493,5 +493,14 @@
   "url": "https://www.courtlistener.com/docket/75278098/enriquez-v-kia-america-inc/",
   "added": "2026-12-02T04:38:06.393849+00:00",
   "pinned": false
+ },
+ "75289688": {
+  "caseName": "Tower Semiconductor Ltd. v. Globalfoundries Inc.",
+  "company": "글로벌파운드리스",
+  "court_id": "txwd",
+  "dateFiled": "2026-12-02",
+  "url": "https://www.courtlistener.com/docket/75289688/tower-semiconductor-ltd-v-globalfoundries-inc/",
+  "added": "2026-12-02T21:01:28.451948+00:00",
+  "pinned": false
  }
 }

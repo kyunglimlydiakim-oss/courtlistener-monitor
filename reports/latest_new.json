@@ -1,74 +1,23 @@
 {
- "generated": "2026-12-02T04:38:06.393849+00:00",
- "report": "20261202_0438.md",
+ "generated": "2026-12-02T21:01:28.451948+00:00",
+ "report": "20261202_2101.md",
  "cases": [
   {
-   "group": "한국 기업",
-   "company": "삼성전자",
-   "caseName": "Hand Tracking IP Protection LLC v. Samsung Electronics Co. Ltd.",
-   "dateFiled": "2026-12-01",
-   "court": "District Court, E.D. Texas",
-   "court_id": "txed",
-   "docketNumber": "2:26-cv-01083",
+   "group": "글로벌 반도체",
+   "company": "글로벌파운드리스",
+   "caseName": "Tower Semiconductor Ltd. v. Globalfoundries Inc.",
+   "dateFiled": "2026-12-02",
+   "court": "District Court, W.D. Texas",
+   "court_id": "txwd",
+   "docketNumber": "7:26-cv-00469",
    "nos": "",
    "cause": "",
    "judge": "",
    "hits": [
-    "Samsung Electronics"
+    "GlobalFoundries"
    ],
-   "url": "https://www.courtlistener.com/docket/75280870/hand-tracking-ip-protection-llc-v-samsung-electronics-co-ltd/",
+   "url": "https://www.courtlistener.com/docket/75289688/tower-semiconductor-ltd-v-globalfoundries-inc/",
    "routine": ""
-  },
-  {
-   "group": "한국 기업",
-   "company": "삼성전자",
-   "caseName": "Garrison Property and Casualty Insurance Company v. Samsung Electronics America, Inc.",
-   "dateFiled": "2026-12-01",
-   "court": "District Court, D. South Dakota",
-   "court_id": "sdd",
-   "docketNumber": "5:26-cv-05144",
-   "nos": "",
-   "cause": "",
-   "judge": "Eric C. Schulte",
-   "hits": [
-    "Samsung Electronics"
-   ],
-   "url": "https://www.courtlistener.com/docket/75279597/garrison-property-and-casualty-insurance-company-v-samsung-electronics/",
-   "routine": "보험사 대위 소송 추정"
-  },
-  {
-   "group": "한국 기업",
-   "company": "삼성전자",
-   "caseName": "First Protective Insurance Company d/b/a Frontline Insurance v. Samsung Electronics America, Inc.",
-   "dateFiled": "2026-12-01",
-   "court": "District Court, M.D. Florida",
-   "court_id": "flmd",
-   "docketNumber": "3:26-cv-03386",
-   "nos": "",
-   "cause": "",
-   "judge": "",
-   "hits": [
-    "Samsung Electronics"
-   ],
-   "url": "https://www.courtlistener.com/docket/75278867/first-protective-insurance-company-dba-frontline-insurance-v-samsung/",
-   "routine": "보험사 대위 소송 추정"
-  },
-  {
-   "group": "한국 기업",
-   "company": "현대차그룹",
-   "caseName": "Enriquez v. Kia America, Inc.",
-   "dateFiled": "2026-12-01",
-   "court": "District Court, M.D. Louisiana",
-   "court_id": "lamd",
-   "docketNumber": "3:26-cv-01342",
-   "nos": "",
-   "cause": "",
-   "judge": "Shelly Deckert Dick",
-   "hits": [
-    "Kia America"
-   ],
-   "url": "https://www.courtlistener.com/docket/75278098/enriquez-v-kia-america-inc/",
-   "routine": "개인 소송 추정(유형 미기재)"
   }
  ]
 }

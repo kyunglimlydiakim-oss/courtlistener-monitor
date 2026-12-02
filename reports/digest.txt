@@ -1,22 +1,20 @@
 MAIL: YES
-RUN: 2026-12-02 04:38 UTC / 신규 4 (검색대상 1, 반복성 3) / 진행 32 (주요 0)
+RUN: 2026-12-02 21:01 UTC / 신규 1 (검색대상 1, 반복성 0) / 진행 42 (주요 0)
 
 [검색] 신규 사건
-N1. 삼성전자 | Hand Tracking IP Protection LLC v. Samsung Electronics Co. Ltd. | 2026-12-01 | District Court, E.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75280870/hand-tracking-ip-protection-llc-v-samsung-electronics-co-ltd/
+N1. 글로벌파운드리스 | Tower Semiconductor Ltd. v. Globalfoundries Inc. | 2026-12-02 | District Court, W.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75289688/tower-semiconductor-ltd-v-globalfoundries-inc/
 
 [메일⑤ 반복성 사건]
-- 삼성전자 | Garrison Property and Casualty Insurance Company v. Samsung Electronics America, Inc. | 2026-12-01 | District Court, D. South Dakota | 보험사 대위 소송 추정
-- 삼성전자 | First Protective Insurance Company d/b/a Frontline Insurance v. Samsung Electronics America, Inc. | 2026-12-01 | District Court, M.D. Florida | 보험사 대위 소송 추정
-- 현대차그룹 | Enriquez v. Kia America, Inc. | 2026-12-01 | District Court, M.D. Louisiana | 개인 소송 추정(유형 미기재)
+없음
 
 [메일⑥ 일상 절차 기록]
-- 글로벌파운드리스 Tower Semiconductor Ltd. v. Globalfoundries Inc.: 12건
-- 엔비디아 Lee v. NVIDIA Corporation: 5건
-- 삼성전자 Hand Tracking IP Protection LLC v. Samsung Electronics Co. Ltd.: 5건
-- 엔비디아 Schnipper v. Huang: 3건
-- 삼성전자 Garrison Property and Casualty Insurance Company v. Samsung Electronic: 2건
-- 르네사스 Navitas Semiconductor Ireland, LLC v. Renesas Electronics Coporation: 1건
-- LG전자 Johnson Controls Building Solutions, LLC v. LG Electronics, Inc.: 1건
-- 삼성전자 First Protective Insurance Company d/b/a Frontline Insurance v. Samsun: 1건
-- 현대차그룹 Enriquez v. Kia America, Inc.: 1건
-- 네이버·카카오 WEBTOON Entertainment Inc. v. In Re DMCA Subpoena to Namecheap, Inc.: 1건
+- 글로벌파운드리스 Tower Semiconductor Ltd. v. Globalfoundries Inc.: 18건
+- 삼성전자 First Protective Insurance Company d/b/a Frontline Insurance v. Samsun: 5건
+- 네이버·카카오 WEBTOON Entertainment Inc. v. In Re DMCA Subpoena to Namecheap, Inc.: 5건
+- 삼성전자 Garrison Property and Casualty Insurance Company v. Samsung Electronic: 3건
+- 삼성전자 Hand Tracking IP Protection LLC v. Samsung Electronics Co. Ltd.: 3건
+- 현대차그룹 Vierra v. Hyundai Motor America: 2건
+- 현대차그룹 Provence v. Hyundai Capital America. Inc., d/b/a/ Kia Motors Finance: 2건
+- 현대차그룹 Numan v. Hyundai Capital America: 2건
+- 삼성디스플레이 Prevalent Display LLC v. Samsung Display Co., Ltd.: 1건
+- LG전자 Solomon v. LG Electronics USA, Inc.: 1건
