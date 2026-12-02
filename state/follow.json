@@ -457,5 +457,41 @@
   "url": "https://www.courtlistener.com/docket/75276695/tower-semiconductor-ltd-v-globalfoundries-inc/",
   "added": "2026-12-01T21:02:14.644155+00:00",
   "pinned": false
+ },
+ "75280870": {
+  "caseName": "Hand Tracking IP Protection LLC v. Samsung Electronics Co. Ltd.",
+  "company": "삼성전자",
+  "court_id": "txed",
+  "dateFiled": "2026-12-01",
+  "url": "https://www.courtlistener.com/docket/75280870/hand-tracking-ip-protection-llc-v-samsung-electronics-co-ltd/",
+  "added": "2026-12-02T04:38:06.393849+00:00",
+  "pinned": false
+ },
+ "75279597": {
+  "caseName": "Garrison Property and Casualty Insurance Company v. Samsung Electronics America, Inc.",
+  "company": "삼성전자",
+  "court_id": "sdd",
+  "dateFiled": "2026-12-01",
+  "url": "https://www.courtlistener.com/docket/75279597/garrison-property-and-casualty-insurance-company-v-samsung-electronics/",
+  "added": "2026-12-02T04:38:06.393849+00:00",
+  "pinned": false
+ },
+ "75278867": {
+  "caseName": "First Protective Insurance Company d/b/a Frontline Insurance v. Samsung Electronics America, Inc.",
+  "company": "삼성전자",
+  "court_id": "flmd",
+  "dateFiled": "2026-12-01",
+  "url": "https://www.courtlistener.com/docket/75278867/first-protective-insurance-company-dba-frontline-insurance-v-samsung/",
+  "added": "2026-12-02T04:38:06.393849+00:00",
+  "pinned": false
+ },
+ "75278098": {
+  "caseName": "Enriquez v. Kia America, Inc.",
+  "company": "현대차그룹",
+  "court_id": "lamd",
+  "dateFiled": "2026-12-01",
+  "url": "https://www.courtlistener.com/docket/75278098/enriquez-v-kia-america-inc/",
+  "added": "2026-12-02T04:38:06.393849+00:00",
+  "pinned": false
  }
 }

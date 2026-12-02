@@ -1,25 +1,22 @@
 MAIL: YES
-RUN: 2026-12-01 21:02 UTC / 신규 2 (검색대상 1, 반복성 1) / 진행 22 (주요 4)
+RUN: 2026-12-02 04:38 UTC / 신규 4 (검색대상 1, 반복성 3) / 진행 32 (주요 0)
 
 [검색] 신규 사건
-N1. 글로벌파운드리스 | Tower Semiconductor Ltd. v. Globalfoundries Inc. | 2026-12-01 | District Court, W.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75276695/tower-semiconductor-ltd-v-globalfoundries-inc/
-
-[검색] 추적 사건 주요 진행
-P1. LG에너지솔루션 | Doe v. LG ENERGY SOLUTION- HONDA BATTERY PLANT d/b/a L-H BATTERY COMPANY, INC. | 2026-12-01 | Amended Complaint | Amended Complaint | PDF 없음 | https://www.courtlistener.com/docket/75104089/3/doe-v-lg-energy-solution-honda-battery-plant-dba-l-h-battery-company/
-P2. 엔비디아 | Kistenmacher v. NVIDIA Corporation | 2026-11-30 | Notice (Other) | NOTICE by Mark Kistenmacher Notice of Publication (Attachments: # 1 Exhibit 1. PSLRA Notice, # 2 Envelope 2. Class Action Update Notice)(Rosen, Laurence) (Filed on 11/30/2026) (Entered: 11/30/2026) | PDF 있음 | https://www.courtlistener.com/docket/75092150/11/kistenmacher-v-nvidia-corporation/
-P3. 현대차그룹 | Numan v. Hyundai Capital America | 2026-12-01 | Notice of Removal | Notice of Removal | PDF 없음 | https://www.courtlistener.com/docket/75256631/2/numan-v-hyundai-capital-america/
-P4. LG에너지솔루션 | LG ENERGY SOLUTION, LTD v. SIGMA MINERAO S.A | 2026-11-30 | Order on Motion for Leave to File Case Under Seal | ORDER granting  4   Motion for Leave to File Case Under Seal. Petitioner's motion to file redacted versions of  the Petition and accompanying documents filed in support, (Doc. 4), is GRANTED. Absent any further order of the Court, any party | PDF 있음 | https://www.courtlistener.com/docket/75162459/5/lg-energy-solution-ltd-v-sigma-minerao-sa/
+N1. 삼성전자 | Hand Tracking IP Protection LLC v. Samsung Electronics Co. Ltd. | 2026-12-01 | District Court, E.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75280870/hand-tracking-ip-protection-llc-v-samsung-electronics-co-ltd/
 
 [메일⑤ 반복성 사건]
-- 현대차그룹 | Numan v. Hyundai Capital America | 2026-11-30 | District Court, N.D. California | 개인 소송 추정(유형 미기재)
+- 삼성전자 | Garrison Property and Casualty Insurance Company v. Samsung Electronics America, Inc. | 2026-12-01 | District Court, D. South Dakota | 보험사 대위 소송 추정
+- 삼성전자 | First Protective Insurance Company d/b/a Frontline Insurance v. Samsung Electronics America, Inc. | 2026-12-01 | District Court, M.D. Florida | 보험사 대위 소송 추정
+- 현대차그룹 | Enriquez v. Kia America, Inc. | 2026-12-01 | District Court, M.D. Louisiana | 개인 소송 추정(유형 미기재)
 
 [메일⑥ 일상 절차 기록]
-- LG전자 Solomon v. LG Electronics USA, Inc.: 6건
-- 삼성전자 Polar Technologies LLC v. Samsung Electronics Co., Ltd.: 3건
-- 현대차그룹 Numan v. Hyundai Capital America: 2건
-- 브로드컴 T. Rowe Price Associates, Inc. v. Broadcom Inc.: 2건
-- 엔비디아 Lee v. NVIDIA Corporation: 1건
+- 글로벌파운드리스 Tower Semiconductor Ltd. v. Globalfoundries Inc.: 12건
+- 엔비디아 Lee v. NVIDIA Corporation: 5건
+- 삼성전자 Hand Tracking IP Protection LLC v. Samsung Electronics Co. Ltd.: 5건
+- 엔비디아 Schnipper v. Huang: 3건
+- 삼성전자 Garrison Property and Casualty Insurance Company v. Samsung Electronic: 2건
+- 르네사스 Navitas Semiconductor Ireland, LLC v. Renesas Electronics Coporation: 1건
 - LG전자 Johnson Controls Building Solutions, LLC v. LG Electronics, Inc.: 1건
-- 엔비디아 Kistenmacher v. NVIDIA Corporation: 1건
-- 글로벌파운드리스 Tower Semiconductor Ltd. v. Globalfoundries Inc.: 1건
+- 삼성전자 First Protective Insurance Company d/b/a Frontline Insurance v. Samsun: 1건
+- 현대차그룹 Enriquez v. Kia America, Inc.: 1건
 - 네이버·카카오 WEBTOON Entertainment Inc. v. In Re DMCA Subpoena to Namecheap, Inc.: 1건
