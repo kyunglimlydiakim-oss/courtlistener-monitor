@@ -502,5 +502,23 @@
   "url": "https://www.courtlistener.com/docket/75289688/tower-semiconductor-ltd-v-globalfoundries-inc/",
   "added": "2026-12-02T21:01:28.451948+00:00",
   "pinned": false
+ },
+ "75319189": {
+  "caseName": "Vazquez v. Hyundai Capital America, Inc.",
+  "company": "현대차그룹",
+  "court_id": "flmd",
+  "dateFiled": "2026-12-03",
+  "url": "https://www.courtlistener.com/docket/75319189/vazquez-v-hyundai-capital-america-inc/",
+  "added": "2026-12-04T04:37:32.303713+00:00",
+  "pinned": false
+ },
+ "75308204": {
+  "caseName": "Guzman v. Samsung Electronics Home Appliances America LLC",
+  "company": "삼성전자",
+  "court_id": "scd",
+  "dateFiled": "2026-12-02",
+  "url": "https://www.courtlistener.com/docket/75308204/guzman-v-samsung-electronics-home-appliances-america-llc/",
+  "added": "2026-12-04T04:37:32.303713+00:00",
+  "pinned": false
  }
 }
