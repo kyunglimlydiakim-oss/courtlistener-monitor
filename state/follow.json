@@ -520,5 +520,23 @@
   "url": "https://www.courtlistener.com/docket/75308204/guzman-v-samsung-electronics-home-appliances-america-llc/",
   "added": "2026-12-04T04:37:32.303713+00:00",
   "pinned": false
+ },
+ "75335289": {
+  "caseName": "Lutheran Senior Services d/b/a EverTrue v. CA, Inc. d/b/a BROADCOM",
+  "company": "브로드컴",
+  "court_id": "moed",
+  "dateFiled": "2026-12-04",
+  "url": "https://www.courtlistener.com/docket/75335289/lutheran-senior-services-dba-evertrue-v-ca-inc-dba-broadcom/",
+  "added": "2026-12-05T04:37:50.563678+00:00",
+  "pinned": false
+ },
+ "75334228": {
+  "caseName": "Uniquify IP Holdings, LLC v. MediaTek Inc.",
+  "company": "미디어텍",
+  "court_id": "txed",
+  "dateFiled": "2026-12-04",
+  "url": "https://www.courtlistener.com/docket/75334228/uniquify-ip-holdings-llc-v-mediatek-inc/",
+  "added": "2026-12-05T04:37:50.563678+00:00",
+  "pinned": false
  }
 }
