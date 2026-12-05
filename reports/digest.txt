@@ -1,18 +1,9 @@
-MAIL: YES
-RUN: 2026-12-05 04:37 UTC / 신규 2 (검색대상 1, 반복성 1) / 진행 31 (주요 0)
-
-[검색] 신규 사건
-N1. 미디어텍 | Uniquify IP Holdings, LLC v. MediaTek Inc. | 2026-12-04 | District Court, E.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75334228/uniquify-ip-holdings-llc-v-mediatek-inc/
+MAIL: NO
+RUN: 2026-12-05 21:01 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 9 (주요 0)
 
 [메일⑤ 반복성 사건]
-- 브로드컴 | Lutheran Senior Services d/b/a EverTrue v. CA, Inc. d/b/a BROADCOM | 2026-12-04 | District Court, E.D. Missouri | 개인 계약 소송
+없음
 
 [메일⑥ 일상 절차 기록]
-- 엔비디아 Kistenmacher v. NVIDIA Corporation: 14건
 - 미디어텍 Uniquify IP Holdings, LLC v. MediaTek Inc.: 8건
-- 삼성전자 Roberts v. Samsung Electronics America Inc: 2건
-- 브로드컴 Lutheran Senior Services d/b/a EverTrue v. CA, Inc. d/b/a BROADCOM: 2건
-- 현대차그룹 Vazquez v. Hyundai Capital America, Inc.: 2건
-- 엔비디아 Beltran v. NVIDIA Corporation: 1건
-- 삼성전자 Kravchuck v. Samsung Electronics America, Inc.: 1건
-- 현대차그룹 Provence v. Hyundai Capital America. Inc., d/b/a/ Kia Motors Finance: 1건
+- 인텔 City of Southfield Fire and Police Retirement System v. Intel Corporat: 1건
