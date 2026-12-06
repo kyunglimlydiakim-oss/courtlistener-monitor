@@ -1,9 +1,8 @@
 MAIL: NO
-RUN: 2026-12-05 21:01 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 9 (주요 0)
+RUN: 2026-12-06 04:37 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 0 (주요 0)
 
 [메일⑤ 반복성 사건]
 없음
 
 [메일⑥ 일상 절차 기록]
-- 미디어텍 Uniquify IP Holdings, LLC v. MediaTek Inc.: 8건
-- 인텔 City of Southfield Fire and Police Retirement System v. Intel Corporat: 1건
+없음
