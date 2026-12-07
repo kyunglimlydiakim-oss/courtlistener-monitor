@@ -1,8 +1,10 @@
 MAIL: NO
-RUN: 2026-12-07 04:38 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 0 (주요 0)
+RUN: 2026-12-07 21:00 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 5 (주요 0)
 
 [메일⑤ 반복성 사건]
 없음
 
 [메일⑥ 일상 절차 기록]
-없음
+- 미디어텍 Uniquify IP Holdings, LLC v. MediaTek Inc.: 3건
+- 현대차그룹 GREENBERGER v. HYUNDAI MOTOR AMERICA: 1건
+- 엔비디아 Kistenmacher v. NVIDIA Corporation: 1건

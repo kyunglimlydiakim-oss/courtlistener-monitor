@@ -1,4 +1,70 @@
 {
- "generated": "2026-12-07T04:38:29.140324+00:00",
- "updates": []
+ "generated": "2026-12-07T21:00:58.907851+00:00",
+ "updates": [
+  {
+   "docket_id": 75099171,
+   "company": "현대차그룹",
+   "caseName": "GREENBERGER v. HYUNDAI MOTOR AMERICA",
+   "court_id": "",
+   "entry_date": "2026-12-07",
+   "entry_number": null,
+   "description": "Update Answer Due Deadline",
+   "short": "Update Answer Due Deadline",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75099171/greenberger-v-hyundai-motor-america/"
+  },
+  {
+   "docket_id": 75092150,
+   "company": "엔비디아",
+   "caseName": "Kistenmacher v. NVIDIA Corporation",
+   "court_id": "",
+   "entry_date": "2026-12-07",
+   "entry_number": 27,
+   "description": "Order on Stipulation",
+   "short": "Order on Stipulation",
+   "level": "일상",
+   "pdf": true,
+   "url": "https://www.courtlistener.com/docket/75092150/27/kistenmacher-v-nvidia-corporation/"
+  },
+  {
+   "docket_id": 75334228,
+   "company": "미디어텍",
+   "caseName": "Uniquify IP Holdings, LLC v. MediaTek Inc.",
+   "court_id": "txed",
+   "entry_date": "2026-12-07",
+   "entry_number": null,
+   "description": "Case Assigned/Reassigned",
+   "short": "Case Assigned/Reassigned",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75334228/uniquify-ip-holdings-llc-v-mediatek-inc/"
+  },
+  {
+   "docket_id": 75334228,
+   "company": "미디어텍",
+   "caseName": "Uniquify IP Holdings, LLC v. MediaTek Inc.",
+   "court_id": "txed",
+   "entry_date": "2026-12-07",
+   "entry_number": 9,
+   "description": "Summons Issued",
+   "short": "Summons Issued",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75334228/9/uniquify-ip-holdings-llc-v-mediatek-inc/"
+  },
+  {
+   "docket_id": 75334228,
+   "company": "미디어텍",
+   "caseName": "Uniquify IP Holdings, LLC v. MediaTek Inc.",
+   "court_id": "txed",
+   "entry_date": "2026-12-07",
+   "entry_number": null,
+   "description": "Clerk's New Suit Notice",
+   "short": "Clerk's New Suit Notice",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75334228/uniquify-ip-holdings-llc-v-mediatek-inc/"
+  }
+ ]
 }
