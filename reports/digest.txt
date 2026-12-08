@@ -1,10 +1,14 @@
 MAIL: NO
-RUN: 2026-12-07 21:00 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 5 (주요 0)
+RUN: 2026-12-08 04:37 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 9 (주요 0)
 
 [메일⑤ 반복성 사건]
 없음
 
 [메일⑥ 일상 절차 기록]
-- 미디어텍 Uniquify IP Holdings, LLC v. MediaTek Inc.: 3건
-- 현대차그룹 GREENBERGER v. HYUNDAI MOTOR AMERICA: 1건
+- 삼성전자 Forrett v. Samsung Electronics America, Inc.: 2건
+- 브로드컴 Lutheran Senior Services d/b/a EverTrue v. CA, Inc. d/b/a BROADCOM: 2건
+- 엔비디아 Beltran v. NVIDIA Corporation: 1건
+- LG에너지솔루션 LG ENERGY SOLUTION ARIZONA, INC. v. EVE ENERGY CO., LTD.: 1건
+- 엔비디아 Lee v. NVIDIA Corporation: 1건
 - 엔비디아 Kistenmacher v. NVIDIA Corporation: 1건
+- 삼성전자 Guzman v. Samsung Electronics Home Appliances America LLC: 1건
