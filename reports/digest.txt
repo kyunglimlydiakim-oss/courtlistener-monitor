@@ -1,14 +1,10 @@
 MAIL: NO
-RUN: 2026-12-08 04:37 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 9 (주요 0)
+RUN: 2026-12-08 21:00 UTC / 신규 1 (검색대상 0, 반복성 1) / 진행 3 (주요 0)
 
 [메일⑤ 반복성 사건]
-없음
+- 현대차그룹 | Welch v. Hyundai Capital America, Inc., a California corpor | 2026-12-08 | United States Bankruptcy Court, M.D. Florida | 개인 소송 추정(유형 미기재)
 
 [메일⑥ 일상 절차 기록]
-- 삼성전자 Forrett v. Samsung Electronics America, Inc.: 2건
-- 브로드컴 Lutheran Senior Services d/b/a EverTrue v. CA, Inc. d/b/a BROADCOM: 2건
+- 현대차그룹 Vierra v. Hyundai Motor America: 1건
 - 엔비디아 Beltran v. NVIDIA Corporation: 1건
-- LG에너지솔루션 LG ENERGY SOLUTION ARIZONA, INC. v. EVE ENERGY CO., LTD.: 1건
-- 엔비디아 Lee v. NVIDIA Corporation: 1건
-- 엔비디아 Kistenmacher v. NVIDIA Corporation: 1건
-- 삼성전자 Guzman v. Samsung Electronics Home Appliances America LLC: 1건
+- 현대차그룹 Vazquez v. Hyundai Capital America, Inc.: 1건

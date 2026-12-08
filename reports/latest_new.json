@@ -1,1 +1,23 @@
-{"generated": "2026-12-08T04:37:34.620648+00:00", "report": null, "cases": []}
+{
+ "generated": "2026-12-08T21:00:54.393307+00:00",
+ "report": "20261208_2100.md",
+ "cases": [
+  {
+   "group": "한국 기업",
+   "company": "현대차그룹",
+   "caseName": "Welch v. Hyundai Capital America, Inc., a California corpor",
+   "dateFiled": "2026-12-08",
+   "court": "United States Bankruptcy Court, M.D. Florida",
+   "court_id": "flmb",
+   "docketNumber": "8:26-ap-00469",
+   "nos": "",
+   "cause": "",
+   "judge": "Roberta A. Colton",
+   "hits": [
+    "Hyundai Capital America"
+   ],
+   "url": "https://www.courtlistener.com/docket/75454091/welch-v-hyundai-capital-america-inc-a-california-corpor/",
+   "routine": "개인 소송 추정(유형 미기재)"
+  }
+ ]
+}
