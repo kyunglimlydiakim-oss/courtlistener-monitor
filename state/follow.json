@@ -547,5 +547,23 @@
   "url": "https://www.courtlistener.com/docket/75454091/welch-v-hyundai-capital-america-inc-a-california-corpor/",
   "added": "2026-12-08T21:00:54.393307+00:00",
   "pinned": false
+ },
+ "75458029": {
+  "caseName": "Bellezza v. Samsung Electronics Co., Ltd.",
+  "company": "삼성전자",
+  "court_id": "txed",
+  "dateFiled": "2026-12-08",
+  "url": "https://www.courtlistener.com/docket/75458029/bellezza-v-samsung-electronics-co-ltd/",
+  "added": "2026-12-09T04:37:40.232209+00:00",
+  "pinned": false
+ },
+ "75458068": {
+  "caseName": "Bellezza v. Taiwan Semiconductor Manufacturing Company Limited",
+  "company": "TSMC",
+  "court_id": "txed",
+  "dateFiled": "2026-12-08",
+  "url": "https://www.courtlistener.com/docket/75458068/bellezza-v-taiwan-semiconductor-manufacturing-company-limited/",
+  "added": "2026-12-09T04:37:40.232209+00:00",
+  "pinned": false
  }
 }

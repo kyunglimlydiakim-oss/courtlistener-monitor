@@ -1,10 +1,15 @@
-MAIL: NO
-RUN: 2026-12-08 21:00 UTC / 신규 1 (검색대상 0, 반복성 1) / 진행 3 (주요 0)
+MAIL: YES
+RUN: 2026-12-09 04:37 UTC / 신규 2 (검색대상 2, 반복성 0) / 진행 10 (주요 0)
+
+[검색] 신규 사건
+N1. 삼성전자 | Bellezza v. Samsung Electronics Co., Ltd. | 2026-12-08 | District Court, E.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75458029/bellezza-v-samsung-electronics-co-ltd/
+N2. TSMC | Bellezza v. Taiwan Semiconductor Manufacturing Company Limited | 2026-12-08 | District Court, E.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75458068/bellezza-v-taiwan-semiconductor-manufacturing-company-limited/
 
 [메일⑤ 반복성 사건]
-- 현대차그룹 | Welch v. Hyundai Capital America, Inc., a California corpor | 2026-12-08 | United States Bankruptcy Court, M.D. Florida | 개인 소송 추정(유형 미기재)
+없음
 
 [메일⑥ 일상 절차 기록]
+- TSMC Bellezza v. Taiwan Semiconductor Manufacturing Company Limited: 4건
+- 삼성전자 Bellezza v. Samsung Electronics Co., Ltd.: 4건
 - 현대차그룹 Vierra v. Hyundai Motor America: 1건
-- 엔비디아 Beltran v. NVIDIA Corporation: 1건
-- 현대차그룹 Vazquez v. Hyundai Capital America, Inc.: 1건
+- 삼성전자 Mutual of Enumclaw Insurance Company v. Samsung Electronics America In: 1건

@@ -1,23 +1,40 @@
 {
- "generated": "2026-12-08T21:00:54.393307+00:00",
- "report": "20261208_2100.md",
+ "generated": "2026-12-09T04:37:40.232209+00:00",
+ "report": "20261209_0437.md",
  "cases": [
   {
    "group": "한국 기업",
-   "company": "현대차그룹",
-   "caseName": "Welch v. Hyundai Capital America, Inc., a California corpor",
+   "company": "삼성전자",
+   "caseName": "Bellezza v. Samsung Electronics Co., Ltd.",
    "dateFiled": "2026-12-08",
-   "court": "United States Bankruptcy Court, M.D. Florida",
-   "court_id": "flmb",
-   "docketNumber": "8:26-ap-00469",
+   "court": "District Court, E.D. Texas",
+   "court_id": "txed",
+   "docketNumber": "2:26-cv-01115",
    "nos": "",
    "cause": "",
-   "judge": "Roberta A. Colton",
+   "judge": "James Rodney Gilstrap",
    "hits": [
-    "Hyundai Capital America"
+    "Samsung Electronics"
    ],
-   "url": "https://www.courtlistener.com/docket/75454091/welch-v-hyundai-capital-america-inc-a-california-corpor/",
-   "routine": "개인 소송 추정(유형 미기재)"
+   "url": "https://www.courtlistener.com/docket/75458029/bellezza-v-samsung-electronics-co-ltd/",
+   "routine": ""
+  },
+  {
+   "group": "글로벌 반도체",
+   "company": "TSMC",
+   "caseName": "Bellezza v. Taiwan Semiconductor Manufacturing Company Limited",
+   "dateFiled": "2026-12-08",
+   "court": "District Court, E.D. Texas",
+   "court_id": "txed",
+   "docketNumber": "2:26-cv-01116",
+   "nos": "",
+   "cause": "",
+   "judge": "",
+   "hits": [
+    "Taiwan Semiconductor Manufacturing"
+   ],
+   "url": "https://www.courtlistener.com/docket/75458068/bellezza-v-taiwan-semiconductor-manufacturing-company-limited/",
+   "routine": ""
   }
  ]
 }
