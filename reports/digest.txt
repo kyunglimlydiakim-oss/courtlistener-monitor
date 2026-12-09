@@ -1,15 +1,17 @@
 MAIL: YES
-RUN: 2026-12-09 04:37 UTC / 신규 2 (검색대상 2, 반복성 0) / 진행 10 (주요 0)
+RUN: 2026-12-09 21:00 UTC / 신규 2 (검색대상 2, 반복성 0) / 진행 9 (주요 0)
 
 [검색] 신규 사건
-N1. 삼성전자 | Bellezza v. Samsung Electronics Co., Ltd. | 2026-12-08 | District Court, E.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75458029/bellezza-v-samsung-electronics-co-ltd/
-N2. TSMC | Bellezza v. Taiwan Semiconductor Manufacturing Company Limited | 2026-12-08 | District Court, E.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75458068/bellezza-v-taiwan-semiconductor-manufacturing-company-limited/
+N1. 삼성전자 | GRECIA v. SAMSUNG ELECTRONICS CO., LTD. | 2026-12-07 | District Court, E.D. Pennsylvania | 유형 미기재 | https://www.courtlistener.com/docket/75482268/grecia-v-samsung-electronics-co-ltd/
+N2. 키옥시아·WD | IC Manage, Inc. v. Sandisk Corporation | 2026-12-09 | District Court, N.D. California | 유형 미기재 | https://www.courtlistener.com/docket/75482577/ic-manage-inc-v-sandisk-corporation/
 
 [메일⑤ 반복성 사건]
 없음
 
 [메일⑥ 일상 절차 기록]
-- TSMC Bellezza v. Taiwan Semiconductor Manufacturing Company Limited: 4건
-- 삼성전자 Bellezza v. Samsung Electronics Co., Ltd.: 4건
-- 현대차그룹 Vierra v. Hyundai Motor America: 1건
-- 삼성전자 Mutual of Enumclaw Insurance Company v. Samsung Electronics America In: 1건
+- 삼성전자 GRECIA v. SAMSUNG ELECTRONICS CO., LTD.: 3건
+- 브로드컴 Lutheran Senior Services d/b/a EverTrue v. CA, Inc. d/b/a BROADCOM: 2건
+- LG에너지솔루션 Doe v. LG ENERGY SOLUTION- HONDA BATTERY PLANT d/b/a L-H BATTERY COMPA: 1건
+- AMD INFERENCE STACK INC. v. Advanced Micro Devices, Inc.: 1건
+- 삼성전자 Guzman v. Samsung Electronics Home Appliances America LLC: 1건
+- 현대차그룹 Welch v. Hyundai Capital America, Inc., a California corpor: 1건

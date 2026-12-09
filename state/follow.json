@@ -565,5 +565,23 @@
   "url": "https://www.courtlistener.com/docket/75458068/bellezza-v-taiwan-semiconductor-manufacturing-company-limited/",
   "added": "2026-12-09T04:37:40.232209+00:00",
   "pinned": false
+ },
+ "75482268": {
+  "caseName": "GRECIA v. SAMSUNG ELECTRONICS CO., LTD.",
+  "company": "삼성전자",
+  "court_id": "paed",
+  "dateFiled": "2026-12-07",
+  "url": "https://www.courtlistener.com/docket/75482268/grecia-v-samsung-electronics-co-ltd/",
+  "added": "2026-12-09T21:00:54.017465+00:00",
+  "pinned": false
+ },
+ "75482577": {
+  "caseName": "IC Manage, Inc. v. Sandisk Corporation",
+  "company": "키옥시아·WD",
+  "court_id": "cand",
+  "dateFiled": "2026-12-09",
+  "url": "https://www.courtlistener.com/docket/75482577/ic-manage-inc-v-sandisk-corporation/",
+  "added": "2026-12-09T21:00:54.017465+00:00",
+  "pinned": false
  }
 }
