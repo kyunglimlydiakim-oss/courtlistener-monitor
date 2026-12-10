@@ -1,17 +1,18 @@
 MAIL: YES
-RUN: 2026-12-10 04:37 UTC / 신규 2 (검색대상 2, 반복성 0) / 진행 17 (주요 1)
+RUN: 2026-12-10 21:00 UTC / 신규 2 (검색대상 2, 반복성 0) / 진행 42 (주요 0)
 
 [검색] 신규 사건
-N1. LG전자 | RP Tech LLC v. LG Electronics Inc. | 2026-12-09 | District Court, E.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75489118/rp-tech-llc-v-lg-electronics-inc/
-N2. 엔비디아 | Komor v. NVIDIA Corporation | 2026-12-08 | District Court, N.D. California | 유형 미기재 | https://www.courtlistener.com/docket/75484181/komor-v-nvidia-corporation/
-
-[검색] 추적 사건 주요 진행
-P1. LG에너지솔루션 | Doe v. LG ENERGY SOLUTION- HONDA BATTERY PLANT d/b/a L-H BATTERY COMPANY, INC. | 2026-12-09 |  | NOTATION ORDER - Plaintiff has provided her name in her Amended Complaint. (Doc. 3 at 4). The Clerk's Office is DIRECTED to update the case caption accordingly. Signed by Magistrate Judge Kimberly A. Jolson on 12/9/26. (jr) (Entered: 12/09/ | PDF 없음 | https://www.courtlistener.com/docket/75104089/4/abuhashim-v-lg-energy-solution-honda-battery-plant/
+N1. 키옥시아·WD | MonolithIC 3D Inc. v. Kioxia Holdings Corporation | 2026-12-10 | District Court, E.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75490696/monolithic-3d-inc-v-kioxia-holdings-corporation/
+N2. 키옥시아·WD | Monolithic 3DTM Inc. v. Sandisk Corporation | 2026-12-09 | District Court, D. Delaware | 유형 미기재 | https://www.courtlistener.com/docket/75489526/monolithic-3dtm-inc-v-sandisk-corporation/
 
 [메일⑤ 반복성 사건]
 없음
 
 [메일⑥ 일상 절차 기록]
-- LG전자 RP Tech LLC v. LG Electronics Inc.: 6건
-- 키옥시아·WD IC Manage, Inc. v. Sandisk Corporation: 6건
-- 엔비디아 Komor v. NVIDIA Corporation: 4건
+- 키옥시아·WD MonolithIC 3D Inc. v. Kioxia Holdings Corporation: 16건
+- 키옥시아·WD IC Manage, Inc. v. Sandisk Corporation: 10건
+- 현대차그룹 Vazquez v. Hyundai Capital America, Inc.: 5건
+- 키옥시아·WD Monolithic 3DTM Inc. v. Sandisk Corporation: 5건
+- LG전자 RP Tech LLC v. LG Electronics Inc.: 3건
+- AMD INFERENCE STACK INC. v. Advanced Micro Devices, Inc.: 2건
+- 엔비디아 Komor v. NVIDIA Corporation: 1건

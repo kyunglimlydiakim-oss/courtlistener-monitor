@@ -601,5 +601,23 @@
   "url": "https://www.courtlistener.com/docket/75484181/komor-v-nvidia-corporation/",
   "added": "2026-12-10T04:37:46.159276+00:00",
   "pinned": false
+ },
+ "75490696": {
+  "caseName": "MonolithIC 3D Inc. v. Kioxia Holdings Corporation",
+  "company": "키옥시아·WD",
+  "court_id": "txed",
+  "dateFiled": "2026-12-10",
+  "url": "https://www.courtlistener.com/docket/75490696/monolithic-3d-inc-v-kioxia-holdings-corporation/",
+  "added": "2026-12-10T21:00:55.120610+00:00",
+  "pinned": false
+ },
+ "75489526": {
+  "caseName": "Monolithic 3DTM Inc. v. Sandisk Corporation",
+  "company": "키옥시아·WD",
+  "court_id": "ded",
+  "dateFiled": "2026-12-09",
+  "url": "https://www.courtlistener.com/docket/75489526/monolithic-3dtm-inc-v-sandisk-corporation/",
+  "added": "2026-12-10T21:00:55.120610+00:00",
+  "pinned": false
  }
 }
