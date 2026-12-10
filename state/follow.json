@@ -583,5 +583,23 @@
   "url": "https://www.courtlistener.com/docket/75482577/ic-manage-inc-v-sandisk-corporation/",
   "added": "2026-12-09T21:00:54.017465+00:00",
   "pinned": false
+ },
+ "75489118": {
+  "caseName": "RP Tech LLC v. LG Electronics Inc.",
+  "company": "LG전자",
+  "court_id": "txed",
+  "dateFiled": "2026-12-09",
+  "url": "https://www.courtlistener.com/docket/75489118/rp-tech-llc-v-lg-electronics-inc/",
+  "added": "2026-12-10T04:37:46.159276+00:00",
+  "pinned": false
+ },
+ "75484181": {
+  "caseName": "Komor v. NVIDIA Corporation",
+  "company": "엔비디아",
+  "court_id": "cand",
+  "dateFiled": "2026-12-08",
+  "url": "https://www.courtlistener.com/docket/75484181/komor-v-nvidia-corporation/",
+  "added": "2026-12-10T04:37:46.159276+00:00",
+  "pinned": false
  }
 }
