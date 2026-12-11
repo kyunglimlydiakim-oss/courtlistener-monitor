@@ -619,5 +619,23 @@
   "url": "https://www.courtlistener.com/docket/75489526/monolithic-3dtm-inc-v-sandisk-corporation/",
   "added": "2026-12-10T21:00:55.120610+00:00",
   "pinned": false
+ },
+ "75499760": {
+  "caseName": "Memory Technologies, LLC, a Nevada limited liability company v. Western Digital Technologies, INC",
+  "company": "키옥시아·WD",
+  "court_id": "cod",
+  "dateFiled": "2026-12-11",
+  "url": "https://www.courtlistener.com/docket/75499760/memory-technologies-llc-a-nevada-limited-liability-company-v-western/",
+  "added": "2026-12-11T21:01:03.867044+00:00",
+  "pinned": false
+ },
+ "75499377": {
+  "caseName": "NXP USA, Inc. v. Scott",
+  "company": "NXP",
+  "court_id": "cit",
+  "dateFiled": "2026-12-11",
+  "url": "https://www.courtlistener.com/docket/75499377/nxp-usa-inc-v-scott/",
+  "added": "2026-12-11T21:01:03.867044+00:00",
+  "pinned": false
  }
 }
