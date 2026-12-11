@@ -1,18 +1,15 @@
 MAIL: YES
-RUN: 2026-12-10 21:00 UTC / 신규 2 (검색대상 2, 반복성 0) / 진행 42 (주요 0)
+RUN: 2026-12-11 04:37 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 9 (주요 1)
 
-[검색] 신규 사건
-N1. 키옥시아·WD | MonolithIC 3D Inc. v. Kioxia Holdings Corporation | 2026-12-10 | District Court, E.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75490696/monolithic-3d-inc-v-kioxia-holdings-corporation/
-N2. 키옥시아·WD | Monolithic 3DTM Inc. v. Sandisk Corporation | 2026-12-09 | District Court, D. Delaware | 유형 미기재 | https://www.courtlistener.com/docket/75489526/monolithic-3dtm-inc-v-sandisk-corporation/
+[검색] 추적 사건 주요 진행
+P1. 현대차그룹 | Ohlendorf v. Kia America, Inc. | 2026-12-10 | Answer to Complaint | Answer to Complaint | PDF 있음 | https://www.courtlistener.com/docket/75123783/3/ohlendorf-v-kia-america-inc/
 
 [메일⑤ 반복성 사건]
 없음
 
 [메일⑥ 일상 절차 기록]
-- 키옥시아·WD MonolithIC 3D Inc. v. Kioxia Holdings Corporation: 16건
-- 키옥시아·WD IC Manage, Inc. v. Sandisk Corporation: 10건
-- 현대차그룹 Vazquez v. Hyundai Capital America, Inc.: 5건
-- 키옥시아·WD Monolithic 3DTM Inc. v. Sandisk Corporation: 5건
-- LG전자 RP Tech LLC v. LG Electronics Inc.: 3건
-- AMD INFERENCE STACK INC. v. Advanced Micro Devices, Inc.: 2건
+- LG전자 Solomon v. LG Electronics USA, Inc.: 3건
+- 현대차그룹 Ohlendorf v. Kia America, Inc.: 2건
+- 엔비디아 Kistenmacher v. NVIDIA Corporation: 1건
+- AMD INFERENCE STACK INC. v. Advanced Micro Devices, Inc.: 1건
 - 엔비디아 Komor v. NVIDIA Corporation: 1건
