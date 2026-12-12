@@ -1,39 +1,57 @@
 {
- "generated": "2026-12-11T21:01:03.867044+00:00",
- "report": "20261211_2101.md",
+ "generated": "2026-12-12T04:37:40.194498+00:00",
+ "report": "20261212_0437.md",
  "cases": [
   {
-   "group": "글로벌 반도체",
-   "company": "키옥시아·WD",
-   "caseName": "Memory Technologies, LLC, a Nevada limited liability company v. Western Digital Technologies, INC",
+   "group": "한국 기업",
+   "company": "삼성디스플레이",
+   "caseName": "Samsung Display Co., LTD. v. NeoLayer LLC",
    "dateFiled": "2026-12-11",
-   "court": "District Court, D. Colorado",
-   "court_id": "cod",
-   "docketNumber": "1:26-cv-07205",
+   "court": "District Court, N.D. California",
+   "court_id": "cand",
+   "docketNumber": "3:26-mc-80388",
    "nos": "",
    "cause": "",
    "judge": "",
    "hits": [
-    "Western Digital"
+    "Samsung Display"
    ],
-   "url": "https://www.courtlistener.com/docket/75499760/memory-technologies-llc-a-nevada-limited-liability-company-v-western/",
+   "url": "https://www.courtlistener.com/docket/75501713/samsung-display-co-ltd-v-neolayer-llc/",
    "routine": ""
   },
   {
    "group": "글로벌 반도체",
-   "company": "NXP",
-   "caseName": "NXP USA, Inc. v. Scott",
+   "company": "인텔",
+   "caseName": "Doty v. Intel Corporation",
    "dateFiled": "2026-12-11",
-   "court": "United States Court of International Trade",
-   "court_id": "cit",
-   "docketNumber": "1:26-cv-05831",
-   "nos": "",
-   "cause": "",
-   "judge": "Unassigned",
+   "court": "District Court, N.D. California",
+   "court_id": "cand",
+   "docketNumber": "5:26-cv-15844",
+   "nos": "증권",
+   "cause": "28:1331 Fed. Question: Securities Violation",
+   "judge": "",
    "hits": [
-    "NXP USA"
+    "Intel Corporation",
+    "Intel Corp"
    ],
-   "url": "https://www.courtlistener.com/docket/75499377/nxp-usa-inc-v-scott/",
+   "url": "https://www.courtlistener.com/docket/75500328/doty-v-intel-corporation/",
+   "routine": ""
+  },
+  {
+   "group": "글로벌 반도체",
+   "company": "키옥시아·WD",
+   "caseName": "v. Memory Technologies, LLC, a Nevada limited liability company",
+   "dateFiled": "2026-12-11",
+   "court": "District Court, D. Colorado",
+   "court_id": "cod",
+   "docketNumber": "1:26-cv-07194",
+   "nos": "기타 법률",
+   "cause": "35:271 Patent Infringement",
+   "judge": "",
+   "hits": [
+    "Western Digital"
+   ],
+   "url": "https://www.courtlistener.com/docket/75498378/v-memory-technologies-llc-a-nevada-limited-liability-company/",
    "routine": ""
   }
  ]

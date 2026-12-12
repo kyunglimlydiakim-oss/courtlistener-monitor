@@ -1,15 +1,19 @@
 MAIL: YES
-RUN: 2026-12-11 21:01 UTC / 신규 2 (검색대상 2, 반복성 0) / 진행 7 (주요 0)
+RUN: 2026-12-12 04:37 UTC / 신규 3 (검색대상 3, 반복성 0) / 진행 28 (주요 0)
 
 [검색] 신규 사건
-N1. 키옥시아·WD | Memory Technologies, LLC, a Nevada limited liability company v. Western Digital Technologies, INC | 2026-12-11 | District Court, D. Colorado | 유형 미기재 | https://www.courtlistener.com/docket/75499760/memory-technologies-llc-a-nevada-limited-liability-company-v-western/
-N2. NXP | NXP USA, Inc. v. Scott | 2026-12-11 | United States Court of International Trade | 유형 미기재 | https://www.courtlistener.com/docket/75499377/nxp-usa-inc-v-scott/
+N1. 삼성디스플레이 | Samsung Display Co., LTD. v. NeoLayer LLC | 2026-12-11 | District Court, N.D. California | 유형 미기재 | https://www.courtlistener.com/docket/75501713/samsung-display-co-ltd-v-neolayer-llc/
+N2. 인텔 | Doty v. Intel Corporation | 2026-12-11 | District Court, N.D. California | 증권 | https://www.courtlistener.com/docket/75500328/doty-v-intel-corporation/
+N3. 키옥시아·WD | v. Memory Technologies, LLC, a Nevada limited liability company | 2026-12-11 | District Court, D. Colorado | 기타 법률 | https://www.courtlistener.com/docket/75498378/v-memory-technologies-llc-a-nevada-limited-liability-company/
 
 [메일⑤ 반복성 사건]
 없음
 
 [메일⑥ 일상 절차 기록]
-- 삼성전자 Kravchuck v. Samsung Electronics America, Inc.: 2건
-- 엔비디아 Kistenmacher v. NVIDIA Corporation: 2건
-- LG에너지솔루션 LG ENERGY SOLUTION ARIZONA, INC. v. EVE ENERGY CO., LTD.: 2건
-- 삼성전자 First Protective Insurance Company d/b/a Frontline Insurance v. Samsun: 1건
+- 키옥시아·WD MonolithIC 3D Inc. v. Kioxia Holdings Corporation: 16건
+- 키옥시아·WD Memory Technologies, LLC, a Nevada limited liability company v. Wester: 4건
+- 인텔 Doty v. Intel Corporation: 3건
+- 삼성디스플레이 Samsung Display Co., LTD. v. NeoLayer LLC: 2건
+- LG전자 Solomon v. LG Electronics USA, Inc.: 1건
+- 삼성전자 Roberts v. Samsung Electronics America Inc: 1건
+- 현대차그룹 Provence v. Hyundai Capital America. Inc., d/b/a/ Kia Motors Finance: 1건

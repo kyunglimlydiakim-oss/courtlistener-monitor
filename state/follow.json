@@ -637,5 +637,32 @@
   "url": "https://www.courtlistener.com/docket/75499377/nxp-usa-inc-v-scott/",
   "added": "2026-12-11T21:01:03.867044+00:00",
   "pinned": false
+ },
+ "75501713": {
+  "caseName": "Samsung Display Co., LTD. v. NeoLayer LLC",
+  "company": "삼성디스플레이",
+  "court_id": "cand",
+  "dateFiled": "2026-12-11",
+  "url": "https://www.courtlistener.com/docket/75501713/samsung-display-co-ltd-v-neolayer-llc/",
+  "added": "2026-12-12T04:37:40.194498+00:00",
+  "pinned": false
+ },
+ "75500328": {
+  "caseName": "Doty v. Intel Corporation",
+  "company": "인텔",
+  "court_id": "cand",
+  "dateFiled": "2026-12-11",
+  "url": "https://www.courtlistener.com/docket/75500328/doty-v-intel-corporation/",
+  "added": "2026-12-12T04:37:40.194498+00:00",
+  "pinned": false
+ },
+ "75498378": {
+  "caseName": "v. Memory Technologies, LLC, a Nevada limited liability company",
+  "company": "키옥시아·WD",
+  "court_id": "cod",
+  "dateFiled": "2026-12-11",
+  "url": "https://www.courtlistener.com/docket/75498378/v-memory-technologies-llc-a-nevada-limited-liability-company/",
+  "added": "2026-12-12T04:37:40.194498+00:00",
+  "pinned": false
  }
 }
