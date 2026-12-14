@@ -1,1 +1,40 @@
-{"generated": "2026-12-14T04:37:30.641455+00:00", "report": null, "cases": []}
+{
+ "generated": "2026-12-14T21:01:06.794562+00:00",
+ "report": "20261214_2101.md",
+ "cases": [
+  {
+   "group": "한국 기업",
+   "company": "삼성전자",
+   "caseName": "California Automobile Insurance Company v. Samsung Electronics America Inc.",
+   "dateFiled": "2026-12-14",
+   "court": "District Court, C.D. California",
+   "court_id": "cacd",
+   "docketNumber": "2:26-cv-14499",
+   "nos": "",
+   "cause": "",
+   "judge": "",
+   "hits": [
+    "Samsung Electronics"
+   ],
+   "url": "https://www.courtlistener.com/docket/75508281/california-automobile-insurance-company-v-samsung-electronics-america-inc/",
+   "routine": "보험사 대위 소송 추정"
+  },
+  {
+   "group": "한국 기업",
+   "company": "삼성전자",
+   "caseName": "QuanteFi Corporation v. Samsung Electronics Co., Ltd",
+   "dateFiled": "2026-12-14",
+   "court": "District Court, E.D. Texas",
+   "court_id": "txed",
+   "docketNumber": "2:26-cv-01150",
+   "nos": "",
+   "cause": "",
+   "judge": "",
+   "hits": [
+    "Samsung Electronics"
+   ],
+   "url": "https://www.courtlistener.com/docket/75508268/quantefi-corporation-v-samsung-electronics-co-ltd/",
+   "routine": ""
+  }
+ ]
+}

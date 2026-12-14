@@ -1,4 +1,109 @@
 {
- "generated": "2026-12-14T04:37:30.641455+00:00",
- "updates": []
+ "generated": "2026-12-14T21:01:06.794562+00:00",
+ "updates": [
+  {
+   "docket_id": 75508281,
+   "company": "삼성전자",
+   "caseName": "California Automobile Insurance Company v. Samsung Electronics America Inc.",
+   "court_id": "cacd",
+   "entry_date": "2026-12-14",
+   "entry_number": 1,
+   "description": "Complaint (Attorney Civil Case Opening)",
+   "short": "Complaint (Attorney Civil Case Opening)",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75508281/1/california-automobile-insurance-company-v-samsung-electronics-america-inc/"
+  },
+  {
+   "docket_id": 75508281,
+   "company": "삼성전자",
+   "caseName": "California Automobile Insurance Company v. Samsung Electronics America Inc.",
+   "court_id": "cacd",
+   "entry_date": "2026-12-14",
+   "entry_number": 2,
+   "description": "Civil Cover Sheet (CV-71)",
+   "short": "Civil Cover Sheet (CV-71)",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75508281/2/california-automobile-insurance-company-v-samsung-electronics-america-inc/"
+  },
+  {
+   "docket_id": 75508281,
+   "company": "삼성전자",
+   "caseName": "California Automobile Insurance Company v. Samsung Electronics America Inc.",
+   "court_id": "cacd",
+   "entry_date": "2026-12-14",
+   "entry_number": 3,
+   "description": "Certificate/Notice of Interested Parties",
+   "short": "Certificate/Notice of Interested Parties",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75508281/3/california-automobile-insurance-company-v-samsung-electronics-america-inc/"
+  },
+  {
+   "docket_id": 75179716,
+   "company": "현대차그룹",
+   "caseName": "Provence v. Hyundai Capital America. Inc., d/b/a/ Kia Motors Finance",
+   "court_id": "flmd",
+   "entry_date": "2026-12-14",
+   "entry_number": null,
+   "description": "Order on Motion to Appear Pro Hac Vice",
+   "short": "Order on Motion to Appear Pro Hac Vice",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75179716/provence-v-hyundai-capital-america-inc-dba-kia-motors-finance/"
+  },
+  {
+   "docket_id": 75500328,
+   "company": "인텔",
+   "caseName": "Doty v. Intel Corporation",
+   "court_id": "cand",
+   "entry_date": "2026-12-14",
+   "entry_number": null,
+   "description": "~Util - Case Assigned by Intake",
+   "short": "~Util - Case Assigned by Intake",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75500328/doty-v-intel-corporation/"
+  },
+  {
+   "docket_id": 75482268,
+   "company": "삼성전자",
+   "caseName": "GRECIA v. SAMSUNG ELECTRONICS CO., LTD.",
+   "court_id": "paed",
+   "entry_date": "2026-12-14",
+   "entry_number": 4,
+   "description": "Pro Se Civil Admin Order 5",
+   "short": "Pro Se Civil Admin Order 5",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75482268/4/grecia-v-samsung-electronics-co-ltd/"
+  },
+  {
+   "docket_id": 75279597,
+   "company": "삼성전자",
+   "caseName": "Garrison Property and Casualty Insurance Company v. Samsung Electronics America, Inc.",
+   "court_id": "sdd",
+   "entry_date": "2026-12-14",
+   "entry_number": 6,
+   "description": "Summons Returned Executed",
+   "short": "Summons Returned Executed",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75279597/6/garrison-property-and-casualty-insurance-company-v-samsung-electronics/"
+  },
+  {
+   "docket_id": 75289688,
+   "company": "글로벌파운드리스",
+   "caseName": "Tower Semiconductor Ltd. v. Globalfoundries Inc.",
+   "court_id": "txwd",
+   "entry_date": "2026-12-14",
+   "entry_number": 14,
+   "description": "Pro Hac Vice Letter",
+   "short": "Pro Hac Vice Letter",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75289688/14/tower-semiconductor-ltd-v-globalfoundries-inc/"
+  }
+ ]
 }

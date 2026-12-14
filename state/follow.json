@@ -664,5 +664,23 @@
   "url": "https://www.courtlistener.com/docket/75498378/v-memory-technologies-llc-a-nevada-limited-liability-company/",
   "added": "2026-12-12T04:37:40.194498+00:00",
   "pinned": false
+ },
+ "75508281": {
+  "caseName": "California Automobile Insurance Company v. Samsung Electronics America Inc.",
+  "company": "삼성전자",
+  "court_id": "cacd",
+  "dateFiled": "2026-12-14",
+  "url": "https://www.courtlistener.com/docket/75508281/california-automobile-insurance-company-v-samsung-electronics-america-inc/",
+  "added": "2026-12-14T21:01:06.794562+00:00",
+  "pinned": false
+ },
+ "75508268": {
+  "caseName": "QuanteFi Corporation v. Samsung Electronics Co., Ltd",
+  "company": "삼성전자",
+  "court_id": "txed",
+  "dateFiled": "2026-12-14",
+  "url": "https://www.courtlistener.com/docket/75508268/quantefi-corporation-v-samsung-electronics-co-ltd/",
+  "added": "2026-12-14T21:01:06.794562+00:00",
+  "pinned": false
  }
 }
