@@ -1,16 +1,10 @@
-MAIL: YES
-RUN: 2026-12-14 21:01 UTC / 신규 2 (검색대상 1, 반복성 1) / 진행 8 (주요 0)
-
-[검색] 신규 사건
-N1. 삼성전자 | QuanteFi Corporation v. Samsung Electronics Co., Ltd | 2026-12-14 | District Court, E.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75508268/quantefi-corporation-v-samsung-electronics-co-ltd/
+MAIL: NO
+RUN: 2026-12-15 04:38 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 10 (주요 0)
 
 [메일⑤ 반복성 사건]
-- 삼성전자 | California Automobile Insurance Company v. Samsung Electronics America Inc. | 2026-12-14 | District Court, C.D. California | 보험사 대위 소송 추정
+없음
 
 [메일⑥ 일상 절차 기록]
-- 삼성전자 California Automobile Insurance Company v. Samsung Electronics America: 3건
-- 현대차그룹 Provence v. Hyundai Capital America. Inc., d/b/a/ Kia Motors Finance: 1건
-- 인텔 Doty v. Intel Corporation: 1건
-- 삼성전자 GRECIA v. SAMSUNG ELECTRONICS CO., LTD.: 1건
-- 삼성전자 Garrison Property and Casualty Insurance Company v. Samsung Electronic: 1건
-- 글로벌파운드리스 Tower Semiconductor Ltd. v. Globalfoundries Inc.: 1건
+- 삼성전자 QuanteFi Corporation v. Samsung Electronics Co., Ltd: 8건
+- 엔비디아 Beltran v. NVIDIA Corporation: 1건
+- 삼성전자 Mutual of Enumclaw Insurance Company v. Samsung Electronics America In: 1건
