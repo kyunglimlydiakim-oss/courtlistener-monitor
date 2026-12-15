@@ -1,1 +1,24 @@
-{"generated": "2026-12-15T04:38:04.507945+00:00", "report": null, "cases": []}
+{
+ "generated": "2026-12-15T21:01:02.225946+00:00",
+ "report": "20261215_2101.md",
+ "cases": [
+  {
+   "group": "한국 기업",
+   "company": "현대차그룹",
+   "caseName": "Ruby, Chapter 7 Trustee for the Bankruptcy Estate v. Hyundai Capital America, Inc. dba Hyundai Motor Fi",
+   "dateFiled": "2026-12-15",
+   "court": "United States Bankruptcy Court, E.D. Virginia",
+   "court_id": "vaeb",
+   "docketNumber": "26-05009",
+   "nos": "",
+   "cause": "",
+   "judge": "",
+   "hits": [
+    "Hyundai Motor",
+    "Hyundai Capital America"
+   ],
+   "url": "https://www.courtlistener.com/docket/75515155/ruby-chapter-7-trustee-for-the-bankruptcy-estate-v-hyundai-capital/",
+   "routine": ""
+  }
+ ]
+}

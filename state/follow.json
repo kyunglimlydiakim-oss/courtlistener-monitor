@@ -682,5 +682,14 @@
   "url": "https://www.courtlistener.com/docket/75508268/quantefi-corporation-v-samsung-electronics-co-ltd/",
   "added": "2026-12-14T21:01:06.794562+00:00",
   "pinned": false
+ },
+ "75515155": {
+  "caseName": "Ruby, Chapter 7 Trustee for the Bankruptcy Estate v. Hyundai Capital America, Inc. dba Hyundai Motor Fi",
+  "company": "현대차그룹",
+  "court_id": "vaeb",
+  "dateFiled": "2026-12-15",
+  "url": "https://www.courtlistener.com/docket/75515155/ruby-chapter-7-trustee-for-the-bankruptcy-estate-v-hyundai-capital/",
+  "added": "2026-12-15T21:01:02.225946+00:00",
+  "pinned": false
  }
 }

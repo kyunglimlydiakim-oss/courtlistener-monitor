@@ -1,10 +1,14 @@
-MAIL: NO
-RUN: 2026-12-15 04:38 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 10 (주요 0)
+MAIL: YES
+RUN: 2026-12-15 21:01 UTC / 신규 1 (검색대상 1, 반복성 0) / 진행 6 (주요 0)
+
+[검색] 신규 사건
+N1. 현대차그룹 | Ruby, Chapter 7 Trustee for the Bankruptcy Estate v. Hyundai Capital America, Inc. dba Hyundai Motor Fi | 2026-12-15 | United States Bankruptcy Court, E.D. Virginia | 유형 미기재 | https://www.courtlistener.com/docket/75515155/ruby-chapter-7-trustee-for-the-bankruptcy-estate-v-hyundai-capital/
 
 [메일⑤ 반복성 사건]
 없음
 
 [메일⑥ 일상 절차 기록]
-- 삼성전자 QuanteFi Corporation v. Samsung Electronics Co., Ltd: 8건
-- 엔비디아 Beltran v. NVIDIA Corporation: 1건
-- 삼성전자 Mutual of Enumclaw Insurance Company v. Samsung Electronics America In: 1건
+- 현대차그룹 Hunter-Brock v. Hyundai Motor America, Inc.: 2건
+- 현대차그룹 Ruby, Chapter 7 Trustee for the Bankruptcy Estate v. Hyundai Capital A: 2건
+- 현대차그룹 Ohlendorf v. Kia America, Inc.: 1건
+- 현대차그룹 Provence v. Hyundai Capital America. Inc., d/b/a/ Kia Motors Finance: 1건
