@@ -691,5 +691,14 @@
   "url": "https://www.courtlistener.com/docket/75515155/ruby-chapter-7-trustee-for-the-bankruptcy-estate-v-hyundai-capital/",
   "added": "2026-12-15T21:01:02.225946+00:00",
   "pinned": false
+ },
+ "75519671": {
+  "caseName": "Meyer v. Intel Corporation",
+  "company": "인텔",
+  "court_id": "cand",
+  "dateFiled": "2026-12-15",
+  "url": "https://www.courtlistener.com/docket/75519671/meyer-v-intel-corporation/",
+  "added": "2026-12-16T04:37:39.166391+00:00",
+  "pinned": false
  }
 }

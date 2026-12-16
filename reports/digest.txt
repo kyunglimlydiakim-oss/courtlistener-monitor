@@ -1,14 +1,15 @@
 MAIL: YES
-RUN: 2026-12-15 21:01 UTC / 신규 1 (검색대상 1, 반복성 0) / 진행 6 (주요 0)
+RUN: 2026-12-16 04:37 UTC / 신규 1 (검색대상 1, 반복성 0) / 진행 7 (주요 0)
 
 [검색] 신규 사건
-N1. 현대차그룹 | Ruby, Chapter 7 Trustee for the Bankruptcy Estate v. Hyundai Capital America, Inc. dba Hyundai Motor Fi | 2026-12-15 | United States Bankruptcy Court, E.D. Virginia | 유형 미기재 | https://www.courtlistener.com/docket/75515155/ruby-chapter-7-trustee-for-the-bankruptcy-estate-v-hyundai-capital/
+N1. 인텔 | Meyer v. Intel Corporation | 2026-12-15 | District Court, N.D. California | 유형 미기재 | https://www.courtlistener.com/docket/75519671/meyer-v-intel-corporation/
 
 [메일⑤ 반복성 사건]
 없음
 
 [메일⑥ 일상 절차 기록]
-- 현대차그룹 Hunter-Brock v. Hyundai Motor America, Inc.: 2건
-- 현대차그룹 Ruby, Chapter 7 Trustee for the Bankruptcy Estate v. Hyundai Capital A: 2건
-- 현대차그룹 Ohlendorf v. Kia America, Inc.: 1건
-- 현대차그룹 Provence v. Hyundai Capital America. Inc., d/b/a/ Kia Motors Finance: 1건
+- 인텔 Meyer v. Intel Corporation: 3건
+- 삼성전자 Roberts v. Samsung Electronics America Inc: 1건
+- 현대차그룹 Scott Cooper as conservator for Nathan Ballenger v. Hyundai Motor Amer: 1건
+- LG전자 Solomon v. LG Electronics USA, Inc.: 1건
+- 삼성전자 Guzman v. Samsung Electronics Home Appliances America LLC: 1건
