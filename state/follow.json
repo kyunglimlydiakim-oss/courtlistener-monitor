@@ -700,5 +700,32 @@
   "url": "https://www.courtlistener.com/docket/75519671/meyer-v-intel-corporation/",
   "added": "2026-12-16T04:37:39.166391+00:00",
   "pinned": false
+ },
+ "75522307": {
+  "caseName": "Vessell v. KIA America Inc.",
+  "company": "현대차그룹",
+  "court_id": "moed",
+  "dateFiled": "2026-12-16",
+  "url": "https://www.courtlistener.com/docket/75522307/vessell-v-kia-america-inc/",
+  "added": "2026-12-16T21:01:01.782446+00:00",
+  "pinned": false
+ },
+ "75521273": {
+  "caseName": "StarNet Insurance Company v. Samsung Electronics Home Appliances America, LLC",
+  "company": "삼성전자",
+  "court_id": "gand",
+  "dateFiled": "2026-12-15",
+  "url": "https://www.courtlistener.com/docket/75521273/starnet-insurance-company-v-samsung-electronics-home-appliances-america/",
+  "added": "2026-12-16T21:01:01.782446+00:00",
+  "pinned": false
+ },
+ "75524062": {
+  "caseName": "Doosan Bobcat North America, Inc. v. United States",
+  "company": "항공·기타",
+  "court_id": "cit",
+  "dateFiled": "2026-12-16",
+  "url": "https://www.courtlistener.com/docket/75524062/doosan-bobcat-north-america-inc-v-united-states/",
+  "added": "2026-12-16T21:01:01.782446+00:00",
+  "pinned": false
  }
 }

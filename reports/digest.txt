@@ -1,15 +1,21 @@
 MAIL: YES
-RUN: 2026-12-16 04:37 UTC / 신규 1 (검색대상 1, 반복성 0) / 진행 7 (주요 0)
+RUN: 2026-12-16 21:01 UTC / 신규 3 (검색대상 1, 반복성 2) / 진행 11 (주요 1)
 
 [검색] 신규 사건
-N1. 인텔 | Meyer v. Intel Corporation | 2026-12-15 | District Court, N.D. California | 유형 미기재 | https://www.courtlistener.com/docket/75519671/meyer-v-intel-corporation/
+N1. 항공·기타 | Doosan Bobcat North America, Inc. v. United States | 2026-12-16 | United States Court of International Trade | 유형 미기재 | https://www.courtlistener.com/docket/75524062/doosan-bobcat-north-america-inc-v-united-states/
+
+[검색] 추적 사건 주요 진행
+P1. 삼성전자 | Roberts v. Samsung Electronics America Inc | 2026-12-16 | Remand | Remand | PDF 없음 | https://www.courtlistener.com/docket/75123392/12/roberts-v-samsung-electronics-america-inc/
 
 [메일⑤ 반복성 사건]
-없음
+- 현대차그룹 | Vessell v. KIA America Inc. | 2026-12-16 | District Court, E.D. Missouri | 개인 소송 추정(유형 미기재)
+- 삼성전자 | StarNet Insurance Company v. Samsung Electronics Home Appliances America, LLC | 2026-12-15 | District Court, N.D. Georgia | 보험사 대위 소송 추정
 
 [메일⑥ 일상 절차 기록]
-- 인텔 Meyer v. Intel Corporation: 3건
-- 삼성전자 Roberts v. Samsung Electronics America Inc: 1건
-- 현대차그룹 Scott Cooper as conservator for Nathan Ballenger v. Hyundai Motor Amer: 1건
-- LG전자 Solomon v. LG Electronics USA, Inc.: 1건
-- 삼성전자 Guzman v. Samsung Electronics Home Appliances America LLC: 1건
+- 삼성전자 Roberts v. Samsung Electronics America Inc: 3건
+- 삼성전자 First Protective Insurance Company d/b/a Frontline Insurance v. Samsun: 2건
+- 키옥시아·WD IC Manage, Inc. v. Sandisk Corporation: 1건
+- 현대차그룹 Ruby, Chapter 7 Trustee for the Bankruptcy Estate v. Hyundai Capital A: 1건
+- 현대차그룹 Vessell v. KIA America Inc.: 1건
+- 키옥시아·WD Monolithic 3DTM Inc. v. Sandisk Corporation: 1건
+- 인텔 Meyer v. Intel Corporation: 1건
