@@ -727,5 +727,23 @@
   "url": "https://www.courtlistener.com/docket/75524062/doosan-bobcat-north-america-inc-v-united-states/",
   "added": "2026-12-16T21:01:01.782446+00:00",
   "pinned": false
+ },
+ "75528287": {
+  "caseName": "CHRISTOFFERSEN v. SAMSUNG ELECTRONICS AMERICA, INC.",
+  "company": "삼성전자",
+  "court_id": "njd",
+  "dateFiled": "2026-12-16",
+  "url": "https://www.courtlistener.com/docket/75528287/christoffersen-v-samsung-electronics-america-inc/",
+  "added": "2026-12-17T04:37:51.789456+00:00",
+  "pinned": false
+ },
+ "75527437": {
+  "caseName": "Zottola v. Hyundai Motor America, Inc.",
+  "company": "현대차그룹",
+  "court_id": "vaed",
+  "dateFiled": "2026-12-16",
+  "url": "https://www.courtlistener.com/docket/75527437/zottola-v-hyundai-motor-america-inc/",
+  "added": "2026-12-17T04:37:51.789456+00:00",
+  "pinned": false
  }
 }

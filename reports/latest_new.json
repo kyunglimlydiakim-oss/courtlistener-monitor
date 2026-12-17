@@ -1,57 +1,41 @@
 {
- "generated": "2026-12-16T21:01:01.782446+00:00",
- "report": "20261216_2101.md",
+ "generated": "2026-12-17T04:37:51.789456+00:00",
+ "report": "20261217_0437.md",
  "cases": [
   {
    "group": "한국 기업",
-   "company": "현대차그룹",
-   "caseName": "Vessell v. KIA America Inc.",
+   "company": "삼성전자",
+   "caseName": "CHRISTOFFERSEN v. SAMSUNG ELECTRONICS AMERICA, INC.",
    "dateFiled": "2026-12-16",
-   "court": "District Court, E.D. Missouri",
-   "court_id": "moed",
-   "docketNumber": "4:26-cv-02149",
+   "court": "District Court, D. New Jersey",
+   "court_id": "njd",
+   "docketNumber": "2:26-cv-16044",
    "nos": "",
    "cause": "",
    "judge": "",
    "hits": [
-    "Kia America"
+    "Samsung Electronics"
    ],
-   "url": "https://www.courtlistener.com/docket/75522307/vessell-v-kia-america-inc/",
+   "url": "https://www.courtlistener.com/docket/75528287/christoffersen-v-samsung-electronics-america-inc/",
    "routine": "개인 소송 추정(유형 미기재)"
   },
   {
    "group": "한국 기업",
-   "company": "삼성전자",
-   "caseName": "StarNet Insurance Company v. Samsung Electronics Home Appliances America, LLC",
-   "dateFiled": "2026-12-15",
-   "court": "District Court, N.D. Georgia",
-   "court_id": "gand",
-   "docketNumber": "1:26-cv-07670",
-   "nos": "",
-   "cause": "",
-   "judge": "Mark Howard Cohen",
-   "hits": [
-    "Samsung Electronics"
-   ],
-   "url": "https://www.courtlistener.com/docket/75521273/starnet-insurance-company-v-samsung-electronics-home-appliances-america/",
-   "routine": "보험사 대위 소송 추정"
-  },
-  {
-   "group": "한국 기업",
-   "company": "항공·기타",
-   "caseName": "Doosan Bobcat North America, Inc. v. United States",
+   "company": "현대차그룹",
+   "caseName": "Zottola v. Hyundai Motor America, Inc.",
    "dateFiled": "2026-12-16",
-   "court": "United States Court of International Trade",
-   "court_id": "cit",
-   "docketNumber": "1:26-cv-05924",
+   "court": "District Court, E.D. Virginia",
+   "court_id": "vaed",
+   "docketNumber": "1:26-cv-04141",
    "nos": "",
    "cause": "",
-   "judge": "Unassigned",
+   "judge": "",
    "hits": [
-    "Doosan"
+    "Hyundai Motor",
+    "Hyundai Motor America"
    ],
-   "url": "https://www.courtlistener.com/docket/75524062/doosan-bobcat-north-america-inc-v-united-states/",
-   "routine": ""
+   "url": "https://www.courtlistener.com/docket/75527437/zottola-v-hyundai-motor-america-inc/",
+   "routine": "개인 소송 추정(유형 미기재)"
   }
  ]
 }
