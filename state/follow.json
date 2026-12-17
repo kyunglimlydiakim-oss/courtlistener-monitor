@@ -745,5 +745,14 @@
   "url": "https://www.courtlistener.com/docket/75527437/zottola-v-hyundai-motor-america-inc/",
   "added": "2026-12-17T04:37:51.789456+00:00",
   "pinned": false
+ },
+ "75538376": {
+  "caseName": "Mahaffey v. Hyundai Motor America Corporation",
+  "company": "현대차그룹",
+  "court_id": "laed",
+  "dateFiled": "2026-12-17",
+  "url": "https://www.courtlistener.com/docket/75538376/mahaffey-v-hyundai-motor-america-corporation/",
+  "added": "2026-12-17T21:01:03.688460+00:00",
+  "pinned": false
  }
 }

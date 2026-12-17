@@ -1,12 +1,16 @@
-MAIL: NO
-RUN: 2026-12-17 04:37 UTC / 신규 2 (검색대상 0, 반복성 2) / 진행 6 (주요 0)
+MAIL: YES
+RUN: 2026-12-17 21:01 UTC / 신규 1 (검색대상 0, 반복성 1) / 진행 8 (주요 2)
+
+[검색] 추적 사건 주요 진행
+P1. 삼성전자 | GRECIA v. SAMSUNG ELECTRONICS CO., LTD. | 2026-12-17 | Amended Complaint | Amended Complaint | PDF 없음 | https://www.courtlistener.com/docket/75482268/5/grecia-v-samsung-electronics-co-ltd/
+P2. 삼성전자 | GRECIA v. SAMSUNG ELECTRONICS CO., LTD. | 2026-12-17 | Praecipe/Request (Not Default) | Praecipe/Request (Not Default) | PDF 없음 | https://www.courtlistener.com/docket/75482268/6/grecia-v-samsung-electronics-co-ltd/
 
 [메일⑤ 반복성 사건]
-- 삼성전자 | CHRISTOFFERSEN v. SAMSUNG ELECTRONICS AMERICA, INC. | 2026-12-16 | District Court, D. New Jersey | 개인 소송 추정(유형 미기재)
-- 현대차그룹 | Zottola v. Hyundai Motor America, Inc. | 2026-12-16 | District Court, E.D. Virginia | 개인 소송 추정(유형 미기재)
+- 현대차그룹 | Mahaffey v. Hyundai Motor America Corporation | 2026-12-17 | District Court, E.D. Louisiana | 개인 소송 추정(유형 미기재)
 
 [메일⑥ 일상 절차 기록]
-- 삼성전자 CHRISTOFFERSEN v. SAMSUNG ELECTRONICS AMERICA, INC.: 3건
-- 엔비디아 Vanegas v. Huang: 1건
-- 삼성전자 Polar Technologies LLC v. Samsung Electronics Co., Ltd.: 1건
+- 삼성전자 CHRISTOFFERSEN v. SAMSUNG ELECTRONICS AMERICA, INC.: 2건
+- 현대차그룹 Scott Cooper as conservator for Nathan Ballenger v. Hyundai Motor Amer: 1건
 - 현대차그룹 Vessell v. KIA America Inc.: 1건
+- 브로드컴 Lutheran Senior Services d/b/a EverTrue v. CA, Inc. d/b/a BROADCOM: 1건
+- 삼성디스플레이 Samsung Display Co., LTD. v. NeoLayer LLC: 1건

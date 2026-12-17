@@ -1,32 +1,15 @@
 {
- "generated": "2026-12-17T04:37:51.789456+00:00",
- "report": "20261217_0437.md",
+ "generated": "2026-12-17T21:01:03.688460+00:00",
+ "report": "20261217_2101.md",
  "cases": [
   {
    "group": "한국 기업",
-   "company": "삼성전자",
-   "caseName": "CHRISTOFFERSEN v. SAMSUNG ELECTRONICS AMERICA, INC.",
-   "dateFiled": "2026-12-16",
-   "court": "District Court, D. New Jersey",
-   "court_id": "njd",
-   "docketNumber": "2:26-cv-16044",
-   "nos": "",
-   "cause": "",
-   "judge": "",
-   "hits": [
-    "Samsung Electronics"
-   ],
-   "url": "https://www.courtlistener.com/docket/75528287/christoffersen-v-samsung-electronics-america-inc/",
-   "routine": "개인 소송 추정(유형 미기재)"
-  },
-  {
-   "group": "한국 기업",
    "company": "현대차그룹",
-   "caseName": "Zottola v. Hyundai Motor America, Inc.",
-   "dateFiled": "2026-12-16",
-   "court": "District Court, E.D. Virginia",
-   "court_id": "vaed",
-   "docketNumber": "1:26-cv-04141",
+   "caseName": "Mahaffey v. Hyundai Motor America Corporation",
+   "dateFiled": "2026-12-17",
+   "court": "District Court, E.D. Louisiana",
+   "court_id": "laed",
+   "docketNumber": "2:26-cv-02867",
    "nos": "",
    "cause": "",
    "judge": "",
@@ -34,7 +17,7 @@
     "Hyundai Motor",
     "Hyundai Motor America"
    ],
-   "url": "https://www.courtlistener.com/docket/75527437/zottola-v-hyundai-motor-america-inc/",
+   "url": "https://www.courtlistener.com/docket/75538376/mahaffey-v-hyundai-motor-america-corporation/",
    "routine": "개인 소송 추정(유형 미기재)"
   }
  ]
