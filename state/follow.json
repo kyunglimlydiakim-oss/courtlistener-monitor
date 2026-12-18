@@ -754,5 +754,32 @@
   "url": "https://www.courtlistener.com/docket/75538376/mahaffey-v-hyundai-motor-america-corporation/",
   "added": "2026-12-17T21:01:03.688460+00:00",
   "pinned": false
+ },
+ "75542936": {
+  "caseName": "Day v. Hanwha Shipping, LLC",
+  "company": "HD현대·한화",
+  "court_id": "txsd",
+  "dateFiled": "2026-12-18",
+  "url": "https://www.courtlistener.com/docket/75542936/day-v-hanwha-shipping-llc/",
+  "added": "2026-12-18T21:01:09.779790+00:00",
+  "pinned": false
+ },
+ "75546086": {
+  "caseName": "Travelers Personal Insurance Company v. Samsung Electronics America, Inc.",
+  "company": "삼성전자",
+  "court_id": "tnmd",
+  "dateFiled": "2026-12-17",
+  "url": "https://www.courtlistener.com/docket/75546086/travelers-personal-insurance-company-v-samsung-electronics-america-inc/",
+  "added": "2026-12-18T21:01:09.779790+00:00",
+  "pinned": false
+ },
+ "75544270": {
+  "caseName": "Salar v. Intel Corporation",
+  "company": "인텔",
+  "court_id": "ord",
+  "dateFiled": "2026-12-18",
+  "url": "https://www.courtlistener.com/docket/75544270/salar-v-intel-corporation/",
+  "added": "2026-12-18T21:01:09.779790+00:00",
+  "pinned": false
  }
 }

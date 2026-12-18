@@ -1,16 +1,20 @@
-MAIL: NO
-RUN: 2026-12-18 04:37 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 16 (주요 0)
+MAIL: YES
+RUN: 2026-12-18 21:01 UTC / 신규 3 (검색대상 2, 반복성 1) / 진행 25 (주요 0)
+
+[검색] 신규 사건
+N1. HD현대·한화 | Day v. Hanwha Shipping, LLC | 2026-12-18 | District Court, S.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75542936/day-v-hanwha-shipping-llc/
+N2. 인텔 | Salar v. Intel Corporation | 2026-12-18 | District Court, D. Oregon | 유형 미기재 | https://www.courtlistener.com/docket/75544270/salar-v-intel-corporation/
 
 [메일⑤ 반복성 사건]
-없음
+- 삼성전자 | Travelers Personal Insurance Company v. Samsung Electronics America, Inc. | 2026-12-17 | District Court, M.D. Tennessee | 보험사 대위 소송 추정
 
 [메일⑥ 일상 절차 기록]
-- 항공·기타 Doosan Bobcat North America, Inc. v. United States: 7건
-- 현대차그룹 Mahaffey v. Hyundai Motor America Corporation: 2건
-- 엔비디아 Beltran v. NVIDIA Corporation: 1건
-- 엔비디아 Vanegas v. Huang: 1건
-- 삼성전자 Roberts v. Samsung Electronics America Inc: 1건
-- 삼성디스플레이 Samsung Display Co., LTD. v. NeoLayer LLC: 1건
-- 삼성전자 First Protective Insurance Company d/b/a Frontline Insurance v. Samsun: 1건
+- 삼성전자 QuanteFi Corporation v. Samsung Electronics Co., Ltd: 8건
+- 현대차그룹 Vessell v. KIA America Inc.: 5건
+- 인텔 Salar v. Intel Corporation: 4건
+- 인텔 Doty v. Intel Corporation: 2건
+- HD현대·한화 Day v. Hanwha Shipping, LLC: 2건
+- 현대차그룹 Scott Cooper as conservator for Nathan Ballenger v. Hyundai Motor Amer: 1건
+- 삼성전자 Polar Technologies LLC v. Samsung Electronics Co., Ltd.: 1건
 - 삼성전자 Guzman v. Samsung Electronics Home Appliances America LLC: 1건
-- 현대차그룹 Vessell v. KIA America Inc.: 1건
+- 현대차그룹 Mahaffey v. Hyundai Motor America Corporation: 1건

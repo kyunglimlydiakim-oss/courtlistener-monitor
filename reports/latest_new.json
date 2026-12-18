@@ -1,1 +1,58 @@
-{"generated": "2026-12-18T04:37:35.160648+00:00", "report": null, "cases": []}
+{
+ "generated": "2026-12-18T21:01:09.779790+00:00",
+ "report": "20261218_2101.md",
+ "cases": [
+  {
+   "group": "한국 기업",
+   "company": "HD현대·한화",
+   "caseName": "Day v. Hanwha Shipping, LLC",
+   "dateFiled": "2026-12-18",
+   "court": "District Court, S.D. Texas",
+   "court_id": "txsd",
+   "docketNumber": "4:26-cv-10854",
+   "nos": "",
+   "cause": "",
+   "judge": "",
+   "hits": [
+    "Hanwha"
+   ],
+   "url": "https://www.courtlistener.com/docket/75542936/day-v-hanwha-shipping-llc/",
+   "routine": ""
+  },
+  {
+   "group": "한국 기업",
+   "company": "삼성전자",
+   "caseName": "Travelers Personal Insurance Company v. Samsung Electronics America, Inc.",
+   "dateFiled": "2026-12-17",
+   "court": "District Court, M.D. Tennessee",
+   "court_id": "tnmd",
+   "docketNumber": "3:26-cv-02055",
+   "nos": "",
+   "cause": "",
+   "judge": "William Lynn Campbell Jr.",
+   "hits": [
+    "Samsung Electronics"
+   ],
+   "url": "https://www.courtlistener.com/docket/75546086/travelers-personal-insurance-company-v-samsung-electronics-america-inc/",
+   "routine": "보험사 대위 소송 추정"
+  },
+  {
+   "group": "글로벌 반도체",
+   "company": "인텔",
+   "caseName": "Salar v. Intel Corporation",
+   "dateFiled": "2026-12-18",
+   "court": "District Court, D. Oregon",
+   "court_id": "ord",
+   "docketNumber": "3:26-cv-02774",
+   "nos": "",
+   "cause": "",
+   "judge": "Adrienne Nelson",
+   "hits": [
+    "Intel Corporation",
+    "Intel Corp"
+   ],
+   "url": "https://www.courtlistener.com/docket/75544270/salar-v-intel-corporation/",
+   "routine": ""
+  }
+ ]
+}
