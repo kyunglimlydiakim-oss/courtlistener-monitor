@@ -1,17 +1,8 @@
-MAIL: YES
-RUN: 2026-12-19 04:38 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 17 (주요 1)
-
-[검색] 추적 사건 주요 진행
-P1. 현대차그룹 | Numan v. Hyundai Capital America | 2026-12-18 | Answer to Complaint (Notice of Removal) | Answer to Complaint (Notice of Removal) | PDF 없음 | https://www.courtlistener.com/docket/75256631/5/numan-v-hyundai-capital-america/
+MAIL: NO
+RUN: 2026-12-19 21:01 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 0 (주요 0)
 
 [메일⑤ 반복성 사건]
 없음
 
 [메일⑥ 일상 절차 기록]
-- 현대차그룹 Zottola v. Hyundai Motor America, Inc.: 5건
-- 인텔 Tran v. Intel Corporation: 3건
-- 인텔 Doty v. Intel Corporation: 3건
-- 인텔 Salar v. Intel Corporation: 2건
-- 인텔 City of Southfield Fire and Police Retirement System v. Intel Corporat: 1건
-- LG전자 Solomon v. LG Electronics USA, Inc.: 1건
-- 인텔 Meyer v. Intel Corporation: 1건
+없음
