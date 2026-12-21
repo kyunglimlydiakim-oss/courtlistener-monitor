@@ -1,4 +1,122 @@
 {
- "generated": "2026-12-21T04:38:13.789477+00:00",
- "updates": []
+ "generated": "2026-12-21T21:01:12.866308+00:00",
+ "updates": [
+  {
+   "docket_id": 75142144,
+   "company": "엔비디아",
+   "caseName": "Beltran v. NVIDIA Corporation",
+   "court_id": "cand",
+   "entry_date": "2026-12-21",
+   "entry_number": 12,
+   "description": "Order",
+   "short": "Order",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75142144/12/beltran-v-nvidia-corporation/"
+  },
+  {
+   "docket_id": 75123392,
+   "company": "삼성전자",
+   "caseName": "Roberts v. Samsung Electronics America Inc",
+   "court_id": "",
+   "entry_date": "2026-12-21",
+   "entry_number": 17,
+   "description": "Order on Motion to Extend Deadlines or Hearings",
+   "short": "Order on Motion to Extend Deadlines or Hearings",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75123392/17/roberts-v-samsung-electronics-america-inc/"
+  },
+  {
+   "docket_id": 75123392,
+   "company": "삼성전자",
+   "caseName": "Roberts v. Samsung Electronics America Inc",
+   "court_id": "",
+   "entry_date": "2026-12-21",
+   "entry_number": 18,
+   "description": "Order on Motion for Extension of Time to File Response/Reply",
+   "short": "Order on Motion for Extension of Time to File Response/Reply",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75123392/18/roberts-v-samsung-electronics-america-inc/"
+  },
+  {
+   "docket_id": 75319189,
+   "company": "현대차그룹",
+   "caseName": "Vazquez v. Hyundai Capital America, Inc.",
+   "court_id": "flmd",
+   "entry_date": "2026-12-21",
+   "entry_number": 10,
+   "description": "Notice of Appearance",
+   "short": "Notice of Appearance",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75319189/10/vazquez-v-hyundai-capital-america-inc/"
+  },
+  {
+   "docket_id": 75319189,
+   "company": "현대차그룹",
+   "caseName": "Vazquez v. Hyundai Capital America, Inc.",
+   "court_id": "flmd",
+   "entry_date": "2026-12-21",
+   "entry_number": 11,
+   "description": "Disclosure Statement - LR 3.03 and FRCP 7.1",
+   "short": "Disclosure Statement - LR 3.03 and FRCP 7.1",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75319189/11/vazquez-v-hyundai-capital-america-inc/"
+  },
+  {
+   "docket_id": 75519671,
+   "company": "인텔",
+   "caseName": "Meyer v. Intel Corporation",
+   "court_id": "cand",
+   "entry_date": "2026-12-21",
+   "entry_number": 5,
+   "description": "Summons Issued",
+   "short": "Summons Issued",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75519671/5/meyer-v-intel-corporation/"
+  },
+  {
+   "docket_id": 75542936,
+   "company": "HD현대·한화",
+   "caseName": "Day v. Hanwha Shipping, LLC",
+   "court_id": "txsd",
+   "entry_date": "2026-12-21",
+   "entry_number": null,
+   "description": "Referral Judge Selected",
+   "short": "Referral Judge Selected",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75542936/day-v-hanwha-shipping-llc/"
+  },
+  {
+   "docket_id": 75542936,
+   "company": "HD현대·한화",
+   "caseName": "Day v. Hanwha Shipping, LLC",
+   "court_id": "txsd",
+   "entry_date": "2026-12-21",
+   "entry_number": 4,
+   "description": "Clerks Notice re Consent to Jurisdiction of Magistrate Judge (FORM, noticing)",
+   "short": "Clerks Notice re Consent to Jurisdiction of Magistrate Judge (FORM, noticing)",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75542936/4/day-v-hanwha-shipping-llc/"
+  },
+  {
+   "docket_id": 75542936,
+   "company": "HD현대·한화",
+   "caseName": "Day v. Hanwha Shipping, LLC",
+   "court_id": "txsd",
+   "entry_date": "2026-12-21",
+   "entry_number": 5,
+   "description": "Order for Initial Conference - FORM",
+   "short": "Order for Initial Conference - FORM",
+   "level": "일상",
+   "pdf": false,
+   "url": "https://www.courtlistener.com/docket/75542936/5/day-v-hanwha-shipping-llc/"
+  }
+ ]
 }
