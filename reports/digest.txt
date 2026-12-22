@@ -1,12 +1,15 @@
-MAIL: NO
-RUN: 2026-12-21 21:01 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 9 (주요 0)
+MAIL: YES
+RUN: 2026-12-22 04:37 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 6 (주요 2)
+
+[검색] 추적 사건 주요 진행
+P1. 현대차그룹 | Numan v. Hyundai Capital America | 2026-12-21 | Remand | Remand | PDF 없음 | https://www.courtlistener.com/docket/75256631/6/numan-v-hyundai-capital-america/
+P2. 인텔 | Meyer v. Intel Corporation | 2026-12-21 | Notice of Voluntary Dismissal | Notice of Voluntary Dismissal | PDF 없음 | https://www.courtlistener.com/docket/75519671/6/meyer-v-intel-corporation/
 
 [메일⑤ 반복성 사건]
 없음
 
 [메일⑥ 일상 절차 기록]
-- HD현대·한화 Day v. Hanwha Shipping, LLC: 3건
-- 삼성전자 Roberts v. Samsung Electronics America Inc: 2건
-- 현대차그룹 Vazquez v. Hyundai Capital America, Inc.: 2건
-- 엔비디아 Beltran v. NVIDIA Corporation: 1건
-- 인텔 Meyer v. Intel Corporation: 1건
+- 삼성전자 QuanteFi Corporation v. Samsung Electronics Co., Ltd: 1건
+- 삼성전자 Guzman v. Samsung Electronics Home Appliances America LLC: 1건
+- 인텔 Salar v. Intel Corporation: 1건
+- HD현대·한화 Day v. Hanwha Shipping, LLC: 1건
