@@ -781,5 +781,23 @@
   "url": "https://www.courtlistener.com/docket/75544270/salar-v-intel-corporation/",
   "added": "2026-12-18T21:01:09.779790+00:00",
   "pinned": false
+ },
+ "75558390": {
+  "caseName": "Dancourt v. Amorepacific US, Inc.",
+  "company": "항공·기타",
+  "court_id": "flsd",
+  "dateFiled": "2026-12-22",
+  "url": "https://www.courtlistener.com/docket/75558390/dancourt-v-amorepacific-us-inc/",
+  "added": "2026-12-22T21:01:13.355964+00:00",
+  "pinned": false
+ },
+ "75558227": {
+  "caseName": "University of Virginia Patent Foundation d/b/a UVA Licensing & Ventures Group v. Broadcom Inc.",
+  "company": "브로드컴",
+  "court_id": "txed",
+  "dateFiled": "2026-12-22",
+  "url": "https://www.courtlistener.com/docket/75558227/university-of-virginia-patent-foundation-dba-uva-licensing-ventures/",
+  "added": "2026-12-22T21:01:13.355964+00:00",
+  "pinned": false
  }
 }

@@ -1,15 +1,28 @@
 MAIL: YES
-RUN: 2026-12-22 04:37 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 6 (주요 2)
+RUN: 2026-12-22 21:01 UTC / 신규 2 (검색대상 2, 반복성 0) / 진행 37 (주요 3)
+
+[검색] 신규 사건
+N1. 항공·기타 | Dancourt v. Amorepacific US, Inc. | 2026-12-22 | District Court, S.D. Florida | 유형 미기재 | https://www.courtlistener.com/docket/75558390/dancourt-v-amorepacific-us-inc/
+N2. 브로드컴 | University of Virginia Patent Foundation d/b/a UVA Licensing & Ventures Group v. Broadcom Inc. | 2026-12-22 | District Court, E.D. Texas | 특허 | https://www.courtlistener.com/docket/75558227/university-of-virginia-patent-foundation-dba-uva-licensing-ventures/
 
 [검색] 추적 사건 주요 진행
-P1. 현대차그룹 | Numan v. Hyundai Capital America | 2026-12-21 | Remand | Remand | PDF 없음 | https://www.courtlistener.com/docket/75256631/6/numan-v-hyundai-capital-america/
-P2. 인텔 | Meyer v. Intel Corporation | 2026-12-21 | Notice of Voluntary Dismissal | Notice of Voluntary Dismissal | PDF 없음 | https://www.courtlistener.com/docket/75519671/6/meyer-v-intel-corporation/
+P1. 현대차그룹 | GREENBERGER v. HYUNDAI MOTOR AMERICA | 2026-12-22 | Answer to Complaint | Answer to Complaint | PDF 없음 | https://www.courtlistener.com/docket/75099171/6/greenberger-v-hyundai-motor-america/
+P2. 현대차그룹 | Liu v. Kia America, Inc. | 2026-12-22 | Answer to Complaint | Answer to Complaint | PDF 없음 | https://www.courtlistener.com/docket/75139930/5/liu-v-kia-america-inc/
+P3. 인텔 | Salar v. Intel Corporation | 2026-12-22 | Amended Complaint (ALL CASE TYPES) | Amended Complaint (ALL CASE TYPES) | PDF 없음 | https://www.courtlistener.com/docket/75544270/7/salar-v-intel-corporation/
 
 [메일⑤ 반복성 사건]
 없음
 
 [메일⑥ 일상 절차 기록]
-- 삼성전자 QuanteFi Corporation v. Samsung Electronics Co., Ltd: 1건
+- 브로드컴 University of Virginia Patent Foundation d/b/a UVA Licensing & Venture: 18건
+- 현대차그룹 Vazquez v. Hyundai Capital America, Inc.: 4건
+- 항공·기타 Dancourt v. Amorepacific US, Inc.: 3건
+- 현대차그룹 GREENBERGER v. HYUNDAI MOTOR AMERICA: 1건
+- 현대차그룹 Liu v. Kia America, Inc.: 1건
+- LG전자 Johnson Controls Building Solutions, LLC v. LG Electronics, Inc.: 1건
+- 현대차그룹 Ruby, Chapter 7 Trustee for the Bankruptcy Estate v. Hyundai Capital A: 1건
+- 삼성디스플레이 Samsung Display Co., LTD. v. NeoLayer LLC: 1건
 - 삼성전자 Guzman v. Samsung Electronics Home Appliances America LLC: 1건
-- 인텔 Salar v. Intel Corporation: 1건
-- HD현대·한화 Day v. Hanwha Shipping, LLC: 1건
+- 인텔 Meyer v. Intel Corporation: 1건
+- 현대차그룹 Mahaffey v. Hyundai Motor America Corporation: 1건
+- 삼성전자 Travelers Personal Insurance Company v. Samsung Electronics America, I: 1건
