@@ -1,1 +1,75 @@
-{"generated": "2026-12-23T04:37:55.224607+00:00", "report": null, "cases": []}
+{
+ "generated": "2026-12-24T04:37:56.584486+00:00",
+ "report": "20261224_0437.md",
+ "cases": [
+  {
+   "group": "한국 기업",
+   "company": "현대차그룹",
+   "caseName": "Slominski v. Hyundai Motor America Corporation",
+   "dateFiled": "2026-12-23",
+   "court": "District Court, D. Oregon",
+   "court_id": "ord",
+   "docketNumber": "3:26-cv-02820",
+   "nos": "계약",
+   "cause": "15:2301 Magnuson-Moss Warranty Act",
+   "judge": "Karin Immergut",
+   "hits": [
+    "Hyundai Motor",
+    "Hyundai Motor America"
+   ],
+   "url": "https://www.courtlistener.com/docket/75570166/slominski-v-hyundai-motor-america-corporation/",
+   "routine": "개인 계약 소송"
+  },
+  {
+   "group": "한국 기업",
+   "company": "삼성전자",
+   "caseName": "LoneStar DSG LLC v. Samsung Electronics Co., Ltd.",
+   "dateFiled": "2026-12-23",
+   "court": "District Court, E.D. Texas",
+   "court_id": "txed",
+   "docketNumber": "2:26-cv-01193",
+   "nos": "",
+   "cause": "",
+   "judge": "",
+   "hits": [
+    "Samsung Electronics"
+   ],
+   "url": "https://www.courtlistener.com/docket/75569923/lonestar-dsg-llc-v-samsung-electronics-co-ltd/",
+   "routine": ""
+  },
+  {
+   "group": "한국 기업",
+   "company": "삼성전자",
+   "caseName": "LoneStar DSG LLC v. Samsung Electronics Co., Ltd.",
+   "dateFiled": "2026-12-23",
+   "court": "District Court, E.D. Texas",
+   "court_id": "txed",
+   "docketNumber": "2:26-cv-01192",
+   "nos": "",
+   "cause": "",
+   "judge": "",
+   "hits": [
+    "Samsung Electronics"
+   ],
+   "url": "https://www.courtlistener.com/docket/75569719/lonestar-dsg-llc-v-samsung-electronics-co-ltd/",
+   "routine": ""
+  },
+  {
+   "group": "한국 기업",
+   "company": "LG전자",
+   "caseName": "Nationwide Property & Casualty Insurance Company As Subrogee of William McKenna and Margaret McKenna v. LG Electronics U.S.A., Inc.",
+   "dateFiled": "2026-12-23",
+   "court": "District Court, E.D. New York",
+   "court_id": "nyed",
+   "docketNumber": "2:26-cv-08333",
+   "nos": "",
+   "cause": "",
+   "judge": "",
+   "hits": [
+    "LG Electronics"
+   ],
+   "url": "https://www.courtlistener.com/docket/75569256/nationwide-property-casualty-insurance-company-as-subrogee-of-william/",
+   "routine": "보험사 대위 소송 추정"
+  }
+ ]
+}

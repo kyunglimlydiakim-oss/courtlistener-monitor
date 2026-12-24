@@ -799,5 +799,41 @@
   "url": "https://www.courtlistener.com/docket/75558227/university-of-virginia-patent-foundation-dba-uva-licensing-ventures/",
   "added": "2026-12-22T21:01:13.355964+00:00",
   "pinned": false
+ },
+ "75570166": {
+  "caseName": "Slominski v. Hyundai Motor America Corporation",
+  "company": "현대차그룹",
+  "court_id": "ord",
+  "dateFiled": "2026-12-23",
+  "url": "https://www.courtlistener.com/docket/75570166/slominski-v-hyundai-motor-america-corporation/",
+  "added": "2026-12-24T04:37:56.584486+00:00",
+  "pinned": false
+ },
+ "75569923": {
+  "caseName": "LoneStar DSG LLC v. Samsung Electronics Co., Ltd.",
+  "company": "삼성전자",
+  "court_id": "txed",
+  "dateFiled": "2026-12-23",
+  "url": "https://www.courtlistener.com/docket/75569923/lonestar-dsg-llc-v-samsung-electronics-co-ltd/",
+  "added": "2026-12-24T04:37:56.584486+00:00",
+  "pinned": false
+ },
+ "75569719": {
+  "caseName": "LoneStar DSG LLC v. Samsung Electronics Co., Ltd.",
+  "company": "삼성전자",
+  "court_id": "txed",
+  "dateFiled": "2026-12-23",
+  "url": "https://www.courtlistener.com/docket/75569719/lonestar-dsg-llc-v-samsung-electronics-co-ltd/",
+  "added": "2026-12-24T04:37:56.584486+00:00",
+  "pinned": false
+ },
+ "75569256": {
+  "caseName": "Nationwide Property & Casualty Insurance Company As Subrogee of William McKenna and Margaret McKenna v. LG Electronics U.S.A., Inc.",
+  "company": "LG전자",
+  "court_id": "nyed",
+  "dateFiled": "2026-12-23",
+  "url": "https://www.courtlistener.com/docket/75569256/nationwide-property-casualty-insurance-company-as-subrogee-of-william/",
+  "added": "2026-12-24T04:37:56.584486+00:00",
+  "pinned": false
  }
 }

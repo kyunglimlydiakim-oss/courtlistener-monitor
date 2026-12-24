@@ -1,11 +1,28 @@
-MAIL: NO
-RUN: 2026-12-23 04:37 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 4 (주요 0)
+MAIL: YES
+RUN: 2026-12-24 04:37 UTC / 신규 4 (검색대상 2, 반복성 2) / 진행 30 (주요 1)
+
+[검색] 신규 사건
+N1. 삼성전자 | LoneStar DSG LLC v. Samsung Electronics Co., Ltd. | 2026-12-23 | District Court, E.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75569923/lonestar-dsg-llc-v-samsung-electronics-co-ltd/
+N2. 삼성전자 | LoneStar DSG LLC v. Samsung Electronics Co., Ltd. | 2026-12-23 | District Court, E.D. Texas | 유형 미기재 | https://www.courtlistener.com/docket/75569719/lonestar-dsg-llc-v-samsung-electronics-co-ltd/
+
+[검색] 추적 사건 주요 진행
+P1. 삼성전자 | Kravchuck v. Samsung Electronics America, Inc. | 2026-12-23 | Division Transfer Out | Division Transfer Out | PDF 없음 | https://www.courtlistener.com/docket/75149012/kravchuck-v-samsung-electronics-america-inc/
 
 [메일⑤ 반복성 사건]
-없음
+- 현대차그룹 | Slominski v. Hyundai Motor America Corporation | 2026-12-23 | District Court, D. Oregon | 개인 계약 소송
+- LG전자 | Nationwide Property & Casualty Insurance Company As Subrogee of William McKenna and Margaret McKenna | 2026-12-23 | District Court, E.D. New York | 보험사 대위 소송 추정
 
 [메일⑥ 일상 절차 기록]
-- 엔비디아 Vanegas v. Huang: 1건
-- 엔비디아 INFERENCE STACK INC. v. NVIDIA Corporation: 1건
-- 삼성디스플레이 Prevalent Display LLC v. Samsung Display Co., Ltd.: 1건
-- 브로드컴 University of Virginia Patent Foundation d/b/a UVA Licensing & Venture: 1건
+- 삼성전자 LoneStar DSG LLC v. Samsung Electronics Co., Ltd.: 10건
+- 삼성전자 Garrison Property and Casualty Insurance Company v. Samsung Electronic: 3건
+- 현대차그룹 Slominski v. Hyundai Motor America Corporation: 3건
+- LG전자 Nationwide Property & Casualty Insurance Company As Subrogee of Willia: 3건
+- 브로드컴 University of Virginia Patent Foundation d/b/a UVA Licensing & Venture: 2건
+- 현대차그룹 Scott Cooper as conservator for Nathan Ballenger v. Hyundai Motor Amer: 1건
+- 현대차그룹 GREENBERGER v. HYUNDAI MOTOR AMERICA: 1건
+- 엔비디아 Beltran v. NVIDIA Corporation: 1건
+- 키옥시아·WD IC Manage, Inc. v. Sandisk Corporation: 1건
+- 삼성전자 GRECIA v. SAMSUNG ELECTRONICS CO., LTD.: 1건
+- 인텔 Doty v. Intel Corporation: 1건
+- 키옥시아·WD Memory Technologies, LLC, a Nevada limited liability company v. Wester: 1건
+- 인텔 Salar v. Intel Corporation: 1건
