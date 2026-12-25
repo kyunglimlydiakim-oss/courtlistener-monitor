@@ -1,31 +1,4 @@
 {
- "generated": "2026-12-24T21:01:07.709893+00:00",
- "updates": [
-  {
-   "docket_id": 75167246,
-   "company": "르네사스",
-   "caseName": "Navitas Semiconductor USA, Inc. v. Renesas Electronics Coporation",
-   "court_id": "txed",
-   "entry_date": "2026-12-24",
-   "entry_number": 8,
-   "description": "Amended Complaint",
-   "short": "Amended Complaint",
-   "level": "주요",
-   "pdf": false,
-   "url": "https://www.courtlistener.com/docket/75167246/8/navitas-semiconductor-usa-inc-v-renesas-electronics-coporation/"
-  },
-  {
-   "docket_id": 75167246,
-   "company": "르네사스",
-   "caseName": "Navitas Semiconductor USA, Inc. v. Renesas Electronics Coporation",
-   "court_id": "txed",
-   "entry_date": "2026-12-24",
-   "entry_number": 9,
-   "description": "Request for Clerk to Issue Document",
-   "short": "Request for Clerk to Issue Document",
-   "level": "일상",
-   "pdf": false,
-   "url": "https://www.courtlistener.com/docket/75167246/9/navitas-semiconductor-usa-inc-v-renesas-electronics-coporation/"
-  }
- ]
+ "generated": "2026-12-25T04:37:49.856250+00:00",
+ "updates": []
 }
