@@ -835,5 +835,14 @@
   "url": "https://www.courtlistener.com/docket/75569256/nationwide-property-casualty-insurance-company-as-subrogee-of-william/",
   "added": "2026-12-24T04:37:56.584486+00:00",
   "pinned": false
+ },
+ "75575967": {
+  "caseName": "Allen v. HD Hyundai Power Transformers, Inc.",
+  "company": "HD현대·한화",
+  "court_id": "almd",
+  "dateFiled": "2026-12-28",
+  "url": "https://www.courtlistener.com/docket/75575967/allen-v-hd-hyundai-power-transformers-inc/",
+  "added": "2026-12-28T21:01:11.350484+00:00",
+  "pinned": false
  }
 }

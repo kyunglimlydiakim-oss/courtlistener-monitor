@@ -1,8 +1,21 @@
-MAIL: NO
-RUN: 2026-12-28 04:37 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 0 (주요 0)
+MAIL: YES
+RUN: 2026-12-28 21:01 UTC / 신규 1 (검색대상 1, 반복성 0) / 진행 23 (주요 0)
+
+[검색] 신규 사건
+N1. HD현대·한화 | Allen v. HD Hyundai Power Transformers, Inc. | 2026-12-28 | District Court, M.D. Alabama | 유형 미기재 | https://www.courtlistener.com/docket/75575967/allen-v-hd-hyundai-power-transformers-inc/
 
 [메일⑤ 반복성 사건]
 없음
 
 [메일⑥ 일상 절차 기록]
-없음
+- 글로벌파운드리스 Tower Semiconductor Ltd. v. Globalfoundries Inc.: 6건
+- 삼성전자 LoneStar DSG LLC v. Samsung Electronics Co., Ltd.: 6건
+- LG전자 Nationwide Property & Casualty Insurance Company As Subrogee of Willia: 3건
+- 삼성전자 Garrison Property and Casualty Insurance Company v. Samsung Electronic: 1건
+- 삼성전자 Bellezza v. Samsung Electronics Co., Ltd.: 1건
+- TSMC Bellezza v. Taiwan Semiconductor Manufacturing Company Limited: 1건
+- 현대차그룹 Numan v. Hyundai Capital America: 1건
+- 키옥시아·WD IC Manage, Inc. v. Sandisk Corporation: 1건
+- 르네사스 Navitas Semiconductor USA, Inc. v. Renesas Electronics Coporation: 1건
+- 인텔 Salar v. Intel Corporation: 1건
+- 브로드컴 University of Virginia Patent Foundation d/b/a UVA Licensing & Venture: 1건
