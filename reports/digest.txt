@@ -1,15 +1,8 @@
 MAIL: NO
-RUN: 2026-12-29 21:01 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 15 (주요 0)
+RUN: 2026-12-30 04:37 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 0 (주요 0)
 
 [메일⑤ 반복성 사건]
 없음
 
 [메일⑥ 일상 절차 기록]
-- HD현대·한화 Allen v. HD Hyundai Power Transformers, Inc.: 6건
-- 글로벌파운드리스 Tower Semiconductor Ltd. v. Globalfoundries Inc.: 2건
-- 현대차그룹 Vazquez v. Hyundai Capital America, Inc.: 2건
-- 브로드컴 Lutheran Senior Services d/b/a EverTrue v. CA, Inc. d/b/a BROADCOM: 1건
-- 키옥시아·WD IC Manage, Inc. v. Sandisk Corporation: 1건
-- 삼성전자 Bellezza v. Samsung Electronics Co., Ltd.: 1건
-- 르네사스 Navitas Semiconductor USA, Inc. v. Renesas Electronics Coporation: 1건
-- 브로드컴 University of Virginia Patent Foundation d/b/a UVA Licensing & Venture: 1건
+없음
