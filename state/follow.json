@@ -844,5 +844,23 @@
   "url": "https://www.courtlistener.com/docket/75575967/allen-v-hd-hyundai-power-transformers-inc/",
   "added": "2026-12-28T21:01:11.350484+00:00",
   "pinned": false
+ },
+ "75589973": {
+  "caseName": "Colon v. Hyundai Capital America, Inc.",
+  "company": "현대차그룹",
+  "court_id": "kywd",
+  "dateFiled": "2026-12-30",
+  "url": "https://www.courtlistener.com/docket/75589973/colon-v-hyundai-capital-america-inc/",
+  "added": "2026-12-31T04:37:54.782049+00:00",
+  "pinned": false
+ },
+ "75590982": {
+  "caseName": "Cannon v. NVIDIA Corporation",
+  "company": "엔비디아",
+  "court_id": "cand",
+  "dateFiled": "2026-12-30",
+  "url": "https://www.courtlistener.com/docket/75590982/cannon-v-nvidia-corporation/",
+  "added": "2026-12-31T04:37:54.782049+00:00",
+  "pinned": false
  }
 }
