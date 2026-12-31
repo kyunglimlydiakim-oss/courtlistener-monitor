@@ -1,20 +1,12 @@
 MAIL: YES
-RUN: 2026-12-31 04:37 UTC / 신규 2 (검색대상 1, 반복성 1) / 진행 16 (주요 1)
-
-[검색] 신규 사건
-N1. 엔비디아 | Cannon v. NVIDIA Corporation | 2026-12-30 | District Court, N.D. California | 증권 | https://www.courtlistener.com/docket/75590982/cannon-v-nvidia-corporation/
+RUN: 2026-12-31 21:01 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 5 (주요 1)
 
 [검색] 추적 사건 주요 진행
-P1. 현대차그룹 | Vazquez v. Hyundai Capital America, Inc. | 2026-12-30 | Answer to Complaint | Answer to Complaint | PDF 없음 | https://www.courtlistener.com/docket/75319189/18/vazquez-v-hyundai-capital-america-inc/
+P1. 삼성전자 | Guzman v. Samsung Electronics Home Appliances America LLC | 2026-12-31 | Remand to State Court | Remand to State Court | PDF 없음 | https://www.courtlistener.com/docket/75308204/16/guzman-v-samsung-electronics-home-appliances-america-llc/
 
 [메일⑤ 반복성 사건]
-- 현대차그룹 | Colon v. Hyundai Capital America, Inc. | 2026-12-30 | District Court, W.D. Kentucky | 개인 소송 추정(유형 미기재)
+없음
 
 [메일⑥ 일상 절차 기록]
-- 브로드컴 University of Virginia Patent Foundation d/b/a UVA Licensing & Venture: 4건
-- 현대차그룹 Vazquez v. Hyundai Capital America, Inc.: 3건
-- 현대차그룹 Colon v. Hyundai Capital America, Inc.: 3건
-- 엔비디아 Komor v. NVIDIA Corporation: 2건
-- 키옥시아·WD MonolithIC 3D Inc. v. Kioxia Holdings Corporation: 1건
-- 글로벌파운드리스 Tower Semiconductor Ltd. v. Globalfoundries Inc.: 1건
-- 엔비디아 Cannon v. NVIDIA Corporation: 1건
+- 엔비디아 Cannon v. NVIDIA Corporation: 2건
+- 삼성전자 LoneStar DSG LLC v. Samsung Electronics Co., Ltd.: 2건
