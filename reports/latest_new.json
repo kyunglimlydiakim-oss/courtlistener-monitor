@@ -1,1 +1,23 @@
-{"generated": "2026-12-31T21:01:03.783950+00:00", "report": null, "cases": []}
+{
+ "generated": "2027-01-01T04:37:49.457316+00:00",
+ "report": "20270101_0437.md",
+ "cases": [
+  {
+   "group": "한국 기업",
+   "company": "삼성전자",
+   "caseName": "Parsons v. Samsung Electronics America, Inc.",
+   "dateFiled": "2026-12-31",
+   "court": "District Court, S.D. New York",
+   "court_id": "nysd",
+   "docketNumber": "1:26-cv-11535",
+   "nos": "",
+   "cause": "",
+   "judge": "",
+   "hits": [
+    "Samsung Electronics"
+   ],
+   "url": "https://www.courtlistener.com/docket/75596835/parsons-v-samsung-electronics-america-inc/",
+   "routine": "개인 소송 추정(유형 미기재)"
+  }
+ ]
+}

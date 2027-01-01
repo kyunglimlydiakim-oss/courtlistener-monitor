@@ -862,5 +862,14 @@
   "url": "https://www.courtlistener.com/docket/75590982/cannon-v-nvidia-corporation/",
   "added": "2026-12-31T04:37:54.782049+00:00",
   "pinned": false
+ },
+ "75596835": {
+  "caseName": "Parsons v. Samsung Electronics America, Inc.",
+  "company": "삼성전자",
+  "court_id": "nysd",
+  "dateFiled": "2026-12-31",
+  "url": "https://www.courtlistener.com/docket/75596835/parsons-v-samsung-electronics-america-inc/",
+  "added": "2027-01-01T04:37:49.457316+00:00",
+  "pinned": false
  }
 }
