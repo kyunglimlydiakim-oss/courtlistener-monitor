@@ -1,10 +1,8 @@
 MAIL: NO
-RUN: 2027-01-01 04:37 UTC / 신규 1 (검색대상 0, 반복성 1) / 진행 6 (주요 0)
+RUN: 2027-01-01 21:01 UTC / 신규 0 (검색대상 0, 반복성 0) / 진행 0 (주요 0)
 
 [메일⑤ 반복성 사건]
-- 삼성전자 | Parsons v. Samsung Electronics America, Inc. | 2026-12-31 | District Court, S.D. New York | 개인 소송 추정(유형 미기재)
+없음
 
 [메일⑥ 일상 절차 기록]
-- 브로드컴 University of Virginia Patent Foundation d/b/a UVA Licensing & Venture: 4건
-- 키옥시아·WD IC Manage, Inc. v. Sandisk Corporation: 1건
-- 삼성전자 Parsons v. Samsung Electronics America, Inc.: 1건
+없음
